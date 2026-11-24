@@ -10,7 +10,7 @@
     "location": "Submit at the Link Below",
     "description": "Award submissions for SMPS Philadelphia's Marketing Communications Awards (MCA) are due November 25th! Submit your entry today!",
     "is_virtual": false,
-    "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=437&ts=1793636361"
+    "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=437&ts=1795448848"
   },
   {
     "chapter": "SMPS Philadelphia",
@@ -101,7 +101,7 @@
     "location": "The City Club of San Francisco, 155 Sansome Street, 10th Floor, San Francisco, CA 94104, https://cityclubsf.com/",
     "description": "Celebrate award-winning work, connect with industry peers, and kick off the holiday season with SMPS SFBAC.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=632&ts=1794971895"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=632&ts=1795490488"
   },
   {
     "chapter": "SMPS Colorado",
@@ -218,7 +218,7 @@
     "location": "Maggiano's Chevy Chase, 5333 Wisconsin Ave NW, Washington, DC 20015",
     "description": "An engaging and informative Lunch & Leads program focused on the exciting RFK Stadium and surrounding area development.",
     "is_virtual": false,
-    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=175&ts=1795125130"
+    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=175&ts=1795457952"
   },
   {
     "chapter": "SMPS North Florida",
@@ -242,7 +242,7 @@
     "sort_date": "2026-12-03",
     "time": "12:00 PM to 1:00 PM",
     "location": "Virtual Zoom Meeting",
-    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors Newcomb & Boyd, LLP \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
+    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors Salas O'Brien \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
     "is_virtual": true,
     "detail_url": "https://smpsatl.starchapter.com/meetinginfo.php?id=397&ts=1791811329"
   },
@@ -400,7 +400,20 @@
     "location": "Multiple Locations",
     "description": "TX SMPS Annual Week of Giving 2026",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=328&ts=1794944549"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=328&ts=1795466824"
+  },
+  {
+    "chapter": "SMPS Arizona",
+    "state": "Arizona",
+    "region": "Southwest",
+    "title": "Movers + Shakers: Blind Date with a Book RESCHEULED!",
+    "date": "December 08, 2026",
+    "sort_date": "2026-12-08",
+    "time": "5:30 PM to 7:00 PM",
+    "location": "First Draft Book Bar, 300 West Camelback Road, Phoenix, AZ 85013",
+    "description": "New venue, same great bookish fun! Calling all book lovers, it's time to find your next great match! Whether you read for fun, learning, or a little escapism, bring a wrapped book to swap, grab a coffee, and connect with fellow bookworms",
+    "is_virtual": false,
+    "detail_url": "https://smpsarizona.starchapter.com/meetinginfo.php?id=296&ts=1795467219"
   },
   {
     "chapter": "SMPS Washington, DC",
@@ -453,19 +466,6 @@
     "description": "Give back to Philadelphia alongside your SMPS Philly community. On Tuesday, December 8, we\u2019re taking our spirit of service into the community at Philly House, where volunteers will serve lunch or dinner to guests. Refund Policy Refunds for cancellations made two business days (48 hours) in advance of an event will be provided and are subject to a $5.00 processing fee. Contact Treasurer via email with requests.",
     "is_virtual": false,
     "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=283&ts=1793629851"
-  },
-  {
-    "chapter": "SMPS Arizona",
-    "state": "Arizona",
-    "region": "Southwest",
-    "title": "Movers + Shakers: Blind Date with a Book RESCHEULED!",
-    "date": "December 08, 2026",
-    "sort_date": "2026-12-08",
-    "time": "5:30 PM to 7:00 PM",
-    "location": "First Draft Book Bar, 300 West Camelback Road, Phoenix, AZ 85013",
-    "description": "New venue, same great bookish fun! Calling all book lovers, it's time to find your next great match! Whether you read for fun, learning, or a little escapism, bring a wrapped book to swap, grab a coffee, and connect with fellow bookworms",
-    "is_virtual": false,
-    "detail_url": "https://smpsarizona.starchapter.com/meetinginfo.php?id=296&ts=1795467219"
   },
   {
     "chapter": "SMPS San Francisco",
@@ -634,7 +634,7 @@
     "location": "TowerPinkster - Grand Rapids, 4 East Fulton St., Grand Rapids, MI 49503",
     "description": "Holiday Charity Event 2026",
     "is_virtual": false,
-    "detail_url": "https://smpswm.starchapter.com/meetinginfo.php?id=84&ts=1793887830"
+    "detail_url": "https://smpswm.starchapter.com/meetinginfo.php?id=84&ts=1795456027"
   },
   {
     "chapter": "SMPS Las Vegas",
@@ -877,11 +877,11 @@
     "title": "The Great SMPS Tampa Bay Holiday Celebration & Bake Off",
     "date": "December 16, 2026",
     "sort_date": "2026-12-16",
-    "time": "4:30 PM to 5:00 PM",
+    "time": "4:30 PM to 7:30 PM",
     "location": "Webb's City Cellar by Green Bench Brewery, 1133 Baum Ave N, St Petersburg, FL 33705",
     "description": "Join us to celebrate our chapters year and the holidays!",
     "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=571&ts=1795196276"
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=571&ts=1795445775"
   },
   {
     "chapter": "SMPS Boston",
@@ -960,6 +960,19 @@
     "description": "Join us for SMPS Seattle's second Cozy Craft Night! As we wrap up another year, we invite you for an evening of community, creativity, and holiday celebration. VIEW ATTENDEES",
     "is_virtual": false,
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=528&ts=1794627377"
+  },
+  {
+    "chapter": "SMPS Nebraska",
+    "state": "Nebraska",
+    "region": "Missouri Valley",
+    "title": "FREE VIRTUAL EVENT - AI Tips & Tricks: What\u2019s Working?",
+    "date": "December 28, 2026",
+    "sort_date": "2026-12-28",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "Virtual Event",
+    "description": "Share your favorite AI tools, prompts, and time-saving tips! \u00a9 2026 SMPS Nebraska All rights reserved. Press Terms of Use Privacy Policy Member Area Admin",
+    "is_virtual": true,
+    "detail_url": "https://smpsnebraska.starchapter.com/meetinginfo.php?id=321&ts=1795458498"
   },
   {
     "chapter": "SMPS Tampa Bay",
@@ -1311,6 +1324,19 @@
     "description": "Join us in Fort Worth, Texas for SRC!",
     "is_virtual": false,
     "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=220&ts=1794332870"
+  },
+  {
+    "chapter": "SMPS Indiana",
+    "state": "Indiana",
+    "region": "Heartland",
+    "title": "No Pressure Prospecting: Building Relationships Without the Sales Pitch",
+    "date": "February 11, 2027",
+    "sort_date": "2027-02-11",
+    "time": "8:30 AM to 10:00 AM",
+    "location": "Lushin Office",
+    "description": "In this interactive workshop, Ryan Ketchum of Lushin will show you how to prospect without feeling salesy, and how to stick with it.",
+    "is_virtual": false,
+    "detail_url": "https://smpsindiana.starchapter.com/meetinginfo.php?id=417&ts=1795449260"
   },
   {
     "chapter": "SMPS Southeast Michigan",
