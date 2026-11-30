@@ -75,7 +75,7 @@
     "location": "The City Club of San Francisco, 155 Sansome Street, 10th Floor, San Francisco, CA 94104, https://cityclubsf.com/",
     "description": "Celebrate award-winning work, connect with industry peers, and kick off the holiday season with SMPS SFBAC.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=632&ts=1795625473"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=632&ts=1796018162"
   },
   {
     "chapter": "SMPS Colorado",
@@ -216,7 +216,7 @@
     "sort_date": "2026-12-03",
     "time": "12:00 PM to 1:00 PM",
     "location": "Virtual Zoom Meeting",
-    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors Thomas & Hutton \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
+    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors KBD Group \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
     "is_virtual": true,
     "detail_url": "https://smpsatl.starchapter.com/meetinginfo.php?id=397&ts=1791811329"
   },
@@ -543,7 +543,7 @@
     "location": "The Citrus Club, 255 South Orange Avenue, Suite 1800, Orlando, FL 32801",
     "description": "Join SMPS Central Florida as industry leaders discuss how aerospace, defense, port operations, cruise activity, transportation infrastructure, and economic development are shaping the future of Brevard County and the Space Coast.",
     "is_virtual": false,
-    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=665&ts=1795193426"
+    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=665&ts=1795979992"
   },
   {
     "chapter": "SMPS Indiana",
@@ -1157,6 +1157,19 @@
     "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=439&ts=1793637133"
   },
   {
+    "chapter": "SMPS San Diego",
+    "state": "California",
+    "region": "Pacific",
+    "title": "Breaking Ground and Breaking Barriers: The Women Shaping Athletics and the Spaces They Play In",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "8:00 AM to 10:00 AM",
+    "location": "SD Tech Center, 9605 Scranton Rd, San Diego, CA 92121",
+    "description": "Women\u2019s sports are one of the fastest-growing sectors in athletics, and facility development is racing to keep pace. Join our panelists as they explore how these projects are prioritized, funded, and delivered.",
+    "is_virtual": false,
+    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1796052704"
+  },
+  {
     "chapter": "SMPS Colorado",
     "state": "Colorado",
     "region": "Southwest",
@@ -1298,6 +1311,19 @@
     "description": "Stay Tuned!",
     "is_virtual": false,
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=355&ts=1793744260"
+  },
+  {
+    "chapter": "SMPS San Diego",
+    "state": "California",
+    "region": "Pacific",
+    "title": "Principals Roundtable | Content Marketing: What\u2019s Worth the Investment?",
+    "date": "February 03, 2027",
+    "sort_date": "2027-02-03",
+    "time": "7:30 AM to 9:00 AM",
+    "location": "DLR Group, 770 First Ave, Unit 300, San Diego, CA 92101",
+    "description": "Join our February Principals Roundtable to discuss where content marketing is delivering real value. Principals who have an SMPS member on staff can join for free.",
+    "is_virtual": false,
+    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=148&ts=1796053349"
   },
   {
     "chapter": "SMPS Connecticut",

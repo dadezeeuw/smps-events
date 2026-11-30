@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-29T22:47:45",
-  "total_events": 116,
+  "last_updated": "2026-11-30T08:29:07",
+  "total_events": 118,
   "batch": {
     "batch_index": 0,
     "batch_count": 1,
@@ -120,9 +120,9 @@
       "url": "https://smpssd.starchapter.com/meetinginfo.php?cat=ALL",
       "status": "success",
       "message": "Scraped successfully.",
-      "events_found": 1,
+      "events_found": 3,
       "load_attempts": 1,
-      "lines_loaded": 51,
+      "lines_loaded": 69,
       "rejected_dates": 0,
       "skipped_past_events": 0
     },
@@ -135,7 +135,7 @@
       "message": "Scraped successfully.",
       "events_found": 4,
       "load_attempts": 1,
-      "lines_loaded": 89,
+      "lines_loaded": 90,
       "rejected_dates": 0,
       "skipped_past_events": 0
     },
@@ -368,7 +368,7 @@
       "status": "success",
       "message": "Scraped successfully.",
       "events_found": 7,
-      "load_attempts": 2,
+      "load_attempts": 1,
       "lines_loaded": 111,
       "rejected_dates": 0,
       "skipped_past_events": 0
