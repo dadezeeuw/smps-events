@@ -1,44 +1,5 @@
 [
   {
-    "chapter": "SMPS Atlanta",
-    "state": "Georgia",
-    "region": "Southeast",
-    "title": "Coastal Cru Currents and Cocktails",
-    "date": "December 01, 2026",
-    "sort_date": "2026-12-01",
-    "time": "4:30 PM to 6:30 PM",
-    "location": "Cohen's Retreat, 5715 Skidaway Road, Savannah, GA 31406",
-    "description": "Join us for Current & Cocktails, a laid-back evening for our SMPS Coastal Cru members!",
-    "is_virtual": false,
-    "detail_url": "https://smpsatl.starchapter.com/meetinginfo.php?id=395&ts=1794931868"
-  },
-  {
-    "chapter": "SMPS Northeast Ohio",
-    "state": "Ohio",
-    "region": "Heartland",
-    "title": "Interview Prep: Sticking the Landing",
-    "date": "December 01, 2026",
-    "sort_date": "2026-12-01",
-    "time": "11:30 AM to 1:00 PM",
-    "location": "Construction Employers Association (CEA) Training Room, 950 Keynote Circle, Suite 10, Cleveland, OH 44131",
-    "description": "Take a fresh look at what it really takes to win an AEC interview!",
-    "is_virtual": false,
-    "detail_url": "https://smpsneo.starchapter.com/meetinginfo.php?id=215&ts=1790787044"
-  },
-  {
-    "chapter": "SMPS Virginia",
-    "state": "Virginia",
-    "region": "Southeast",
-    "title": "Find Your Why: Combine your Unique Motivations and Strengths to Excel at Work",
-    "date": "December 01, 2026",
-    "sort_date": "2026-12-01",
-    "time": "11:15 AM EST to 1:00 PM EST",
-    "location": "Timmons Group & Virtual, 7053 Celebration Park Ave Ste 300, Richmond, VA 23225",
-    "description": "Discover your Enneagram type and uncover the motivations, strengths, and hidden superpowers that make you uniquely you.",
-    "is_virtual": true,
-    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=248&ts=1784910255"
-  },
-  {
     "chapter": "SMPS Alabama",
     "state": "Alabama",
     "region": "Southeast",
@@ -62,7 +23,7 @@
     "location": "Pure Project North Park, 2867 El Cajon Blvd, San Diego, CA 92104",
     "description": "Join us for a laid-back holiday evening filled with opportunities to mix and mingle with colleagues across the AEC industry.",
     "is_virtual": false,
-    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=145&ts=1790693070"
+    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=145&ts=1796083704"
   },
   {
     "chapter": "SMPS San Francisco",
@@ -75,7 +36,7 @@
     "location": "The City Club of San Francisco, 155 Sansome Street, 10th Floor, San Francisco, CA 94104, https://cityclubsf.com/",
     "description": "Celebrate award-winning work, connect with industry peers, and kick off the holiday season with SMPS SFBAC.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=632&ts=1796018162"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=632&ts=1796183247"
   },
   {
     "chapter": "SMPS Colorado",
@@ -101,7 +62,7 @@
     "location": "Leahi Brewing Company, 1 Aloha Tower Dr, Honolulu, HI 96813",
     "description": "Come ready to mix, mingle, and build a little holiday magic",
     "is_virtual": false,
-    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=276&ts=1795135973"
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=276&ts=1796105079"
   },
   {
     "chapter": "SMPS Indiana",
@@ -140,7 +101,7 @@
     "location": "Nicky's Coal Fired Pizza, 5026 Centennial Blvd, Nashville, TN 37209, https://www.nickysnashville.com/",
     "description": "We\u2019ve made the connections, attended the events, and survived another year in AEC. Sounds like a good reason to celebrate.",
     "is_virtual": false,
-    "detail_url": "https://smpsnashville.starchapter.com/meetinginfo.php?id=290&ts=1795633285"
+    "detail_url": "https://smpsnashville.starchapter.com/meetinginfo.php?id=290&ts=1796155429"
   },
   {
     "chapter": "SMPS Seattle",
@@ -166,7 +127,7 @@
     "location": "KPMB Architects, 351 King St E Ste 1200",
     "description": "Toronto, ON M5A 0L6 Join SMPS Ontario on December 2 for our Annual General Meeting, followed by a panel discussion on the insights of Amplify A|E|C 2026.",
     "is_virtual": false,
-    "detail_url": "https://smpsontario.starchapter.com/meetinginfo.php?id=260&ts=1795134235"
+    "detail_url": "https://smpsontario.starchapter.com/meetinginfo.php?id=260&ts=1796160669"
   },
   {
     "chapter": "SMPS Ozarks",
@@ -192,7 +153,7 @@
     "location": "Maggiano's Chevy Chase, 5333 Wisconsin Ave NW, Washington, DC 20015",
     "description": "An engaging and informative Lunch & Leads program focused on the exciting RFK Stadium and surrounding area development.",
     "is_virtual": false,
-    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=175&ts=1795665189"
+    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=175&ts=1796077007"
   },
   {
     "chapter": "SMPS North Florida",
@@ -205,7 +166,7 @@
     "location": "Sweet Pete's, 400 N Hogan St, Jacksonville, FL 32202",
     "description": "Join SMPS North Florida for our 2026 Holiday Party on Dec. 3!",
     "is_virtual": false,
-    "detail_url": "https://smpsnorthflorida.starchapter.com/meetinginfo.php?id=110&ts=1793989340"
+    "detail_url": "https://smpsnorthflorida.starchapter.com/meetinginfo.php?id=110&ts=1796054466"
   },
   {
     "chapter": "SMPS Atlanta",
@@ -216,7 +177,7 @@
     "sort_date": "2026-12-03",
     "time": "12:00 PM to 1:00 PM",
     "location": "Virtual Zoom Meeting",
-    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors KBD Group \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
+    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors Salas O'Brien \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
     "is_virtual": true,
     "detail_url": "https://smpsatl.starchapter.com/meetinginfo.php?id=397&ts=1791811329"
   },
@@ -309,7 +270,7 @@
     "location": "The Junior League of Houston, 1811 Briar Oaks Lane, Houston, TX 77027",
     "description": "Join us as we celebrate the year's mentors, graduates, and award winners from our One2One Mentor Program and chapter!",
     "is_virtual": false,
-    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=203&ts=1794933816"
+    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=203&ts=1796142314"
   },
   {
     "chapter": "SMPS San Antonio",
@@ -322,7 +283,7 @@
     "location": "Centre Club (Weston Centre), 112 E Pecan Street, 30th Floor, San Antonio, TX 78205, Join us for the Annual Members Only Holiday Luncheon + Donation Drive",
     "description": "Follow Us",
     "is_virtual": false,
-    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=274&ts=1794351042"
+    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=274&ts=1796077935"
   },
   {
     "chapter": "SMPS Arizona",
@@ -364,6 +325,32 @@
     "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=570&ts=1793885619"
   },
   {
+    "chapter": "SMPS Oklahoma",
+    "state": "Oklahoma",
+    "region": "Southern",
+    "title": "Holiday Table Talk TULSA",
+    "date": "December 07, 2026",
+    "sort_date": "2026-12-07",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "Los Cabos, 151 Bass Pro Dr, Broken Arrow, OK 74012",
+    "description": "Make your holiday lunch count! Join us for good food, great company and a chance to give back to our communities.",
+    "is_virtual": false,
+    "detail_url": "https://smpsoklahoma.starchapter.com/meetinginfo.php?id=197&ts=1796085883"
+  },
+  {
+    "chapter": "SMPS Oklahoma",
+    "state": "Oklahoma",
+    "region": "Southern",
+    "title": "Holiday Table Talk OKC",
+    "date": "December 07, 2026",
+    "sort_date": "2026-12-07",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "Malfi Encoteca, 201 NW 10th St, Oklahoma City, OK 73103",
+    "description": "Make your holiday lunch count! Join us for good food, great company and a chance to give back to our communities.",
+    "is_virtual": false,
+    "detail_url": "https://smpsoklahoma.starchapter.com/meetinginfo.php?id=198&ts=1796085901"
+  },
+  {
     "chapter": "SMPS North Texas",
     "state": "Texas",
     "region": "Southern",
@@ -374,7 +361,7 @@
     "location": "Multiple Locations",
     "description": "TX SMPS Annual Week of Giving 2026",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=328&ts=1795466824"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=328&ts=1796075433"
   },
   {
     "chapter": "SMPS Arizona",
@@ -530,7 +517,7 @@
     "location": "Eaglewood Golf Course Clubhouse, 1110 E Eaglewood Dr, North Salt Lake, UT 84054",
     "description": "SMPS Utah Annual Holiday Gala",
     "is_virtual": false,
-    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=476&ts=1795128450"
+    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=476&ts=1796150478"
   },
   {
     "chapter": "SMPS Central Florida",
@@ -582,7 +569,7 @@
     "location": "Zoom",
     "description": "Getting employees to engage on LinkedIn is a challenge many AEC marketers know well. How do you encourage busy technical professionals to share their work, engage with company content, and become active advocates for your firm?",
     "is_virtual": true,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=212&ts=1795570417"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=212&ts=1796062238"
   },
   {
     "chapter": "SMPS Southeast Michigan",
@@ -699,7 +686,7 @@
     "location": "Jason Aldean's Kitchen + Bar, 393 North Shore Drive, Pittsburgh, PA 15212",
     "description": "Join SMPS Pittsburgh for our Annual Ugly Sweater Holiday Party! Follow Us",
     "is_virtual": false,
-    "detail_url": "https://smpspittsburgh.starchapter.com/meetinginfo.php?id=160&ts=1794234880"
+    "detail_url": "https://smpspittsburgh.starchapter.com/meetinginfo.php?id=160&ts=1796052792"
   },
   {
     "chapter": "SMPS Palmetto",
@@ -725,7 +712,7 @@
     "location": "Four Seasons Hotel, 100 Demonbreun St, Nashville, TN 37201",
     "description": "Tennessee is growing, and the decisions we make today will shape how our communities, infrastructure, and economy evolve for generations to come. Meeting that challenge will take more than individual expertise. It will take an industry working together. Follow us! Join our mailing list Subscribe \u00a9 2026 SMPS Nashville All rights reserved. Press Terms of Use Privacy Policy Member Area Site Map Admin",
     "is_virtual": false,
-    "detail_url": "https://smpsnashville.starchapter.com/meetinginfo.php?id=289&ts=1795144228"
+    "detail_url": "https://smpsnashville.starchapter.com/meetinginfo.php?id=289&ts=1796160947"
   },
   {
     "chapter": "SMPS Houston",
@@ -822,14 +809,14 @@
     "chapter": "SMPS Wisconsin",
     "state": "Wisconsin",
     "region": "Heartland",
-    "title": "SMPS-WI December Virtual Program - The Toilet Paper Theory: How Small Details Shape the Client Experience",
+    "title": "The Toilet Paper Theory: How Small Details Shape the Client Experience",
     "date": "December 15, 2026",
     "sort_date": "2026-12-15",
     "time": "12:00 PM CST to 1:00 PM CST",
     "location": "Virtual Program",
     "description": "Learn how marketers can help bridge the gap between brand promise and client reality by identifying and improving the moments that matter most.",
     "is_virtual": true,
-    "detail_url": "https://smpswisconsin.starchapter.com/meetinginfo.php?id=205&ts=1795544878"
+    "detail_url": "https://smpswisconsin.starchapter.com/meetinginfo.php?id=205&ts=1796053968"
   },
   {
     "chapter": "SMPS Los Angeles",
@@ -842,7 +829,7 @@
     "location": "Skirball Cultural Center, 2701 N Sepulveda Blvd., Los Angeles, CA 90049",
     "description": "Celebrate 40 years of the Leonardo Awards with SMPS/LA, honoring AEC leaders, marketing excellence, and the year together in style",
     "is_virtual": false,
-    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1795407046"
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1796076964"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -866,9 +853,9 @@
     "sort_date": "2026-12-16",
     "time": "4:30 PM to 7:30 PM",
     "location": "Webb's City Cellar by Green Bench Brewery, 1133 Baum Ave N, St Petersburg, FL 33705",
-    "description": "Join us to celebrate our chapters year and the holidays!",
+    "description": "Join us to celebrate our chapter's year and the holidays!",
     "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=571&ts=1795445775"
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=571&ts=1796217659"
   },
   {
     "chapter": "SMPS Boston",
@@ -933,7 +920,20 @@
     "location": "TOKY, 3141 Locust St,, St. Louis, MO 63103, Celebrate the season with a festive gathering of the St. Louis marketing community!, Photos are frequently taken at our chapter events. The SMPS St. Louis Chapter has the right to use photos from our events for any purpose, including but not limited to use in publications, on social media, in the newsletter, promotional materials, or on our website.",
     "description": "Policies Substitution Policy Any substitution to a Member exclusive event will be charged a $100 fee. Walk-in Policy To ensure we can comfortably accommodate all attendees, anyone who registers after the deadline will be charged an additional $10 walk-in fee. Cancellation/Refund Policy Cancellations made 48-hours/2 days prior to the event will be fully refunded. Due to our commitment with the meeting facility for food and beverage quantities, all other cancellations or no-shows will be invoiced for the full cost of the event. In the event the registrant is unable to attend, another individual from their firm can attend and the attendee will be expected to pay-at-the-door any applicable cost difference (ie: member vs non-member). Photography Disclaimer",
     "is_virtual": false,
-    "detail_url": "https://smpsstlouis.starchapter.com/meetinginfo.php?id=297&ts=1794595969"
+    "detail_url": "https://smpsstlouis.starchapter.com/meetinginfo.php?id=297&ts=1796164291"
+  },
+  {
+    "chapter": "SMPS Utah",
+    "state": "Utah",
+    "region": "Southwest",
+    "title": "Senior Marketers: Leading Through Change",
+    "date": "December 17, 2026",
+    "sort_date": "2026-12-17",
+    "time": "8:00 AM to 9:30 AM",
+    "location": "Urban Sailor Coffee (Sugarhouse Location), 1327 E 2100 S Suite 102, Salt Lake City, UT 84105, https://urbansailorcoffee.com/",
+    "description": "Change is inevitable, but progress requires intentional leadership. Join fellow senior marketers to explore how to turn uncertainty, disruption, and resistance into opportunities for growth and lasting impact.",
+    "is_virtual": false,
+    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=477&ts=1796174104"
   },
   {
     "chapter": "SMPS Seattle",
@@ -1089,7 +1089,7 @@
     "location": "WSKY Stadium, 5625 Polaris Ave Suite 100, Las Vegas, NV 89118",
     "description": "Kick-off the New Year with meaningful connections and insightful updates!",
     "is_virtual": false,
-    "detail_url": "https://smpslasvegas.starchapter.com/meetinginfo.php?id=80&ts=1792194974"
+    "detail_url": "https://smpslasvegas.starchapter.com/meetinginfo.php?id=80&ts=1796116702"
   },
   {
     "chapter": "SMPS Boston",
@@ -1128,7 +1128,7 @@
     "location": "Drive Shack Richmond, 1647 Four Rings Drive, Richmond, VA 23233, Kick off 2027 with SMPS Virginia at Drive Shack for an evening of golf, networking, and giving back to our community., 1785 Kitimal Drive, Virginia Beach, VA 23454",
     "description": "Follow Us Contact Us Get in Touch Sponsors Join Mailing List E-blasts include important announcements, upcoming events, and member/sponsor highlights. Get the latest news \u00a9 2026 SMPS Virginia All rights reserved. Terms of Use Privacy Policy Admin",
     "is_virtual": false,
-    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=255&ts=1795112828"
+    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=248&ts=1784910255"
   },
   {
     "chapter": "SMPS Northern New England",
@@ -1157,6 +1157,19 @@
     "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=439&ts=1793637133"
   },
   {
+    "chapter": "SMPS Upstate New York",
+    "state": "New York",
+    "region": "Northeast",
+    "title": "Make the Most of Your SMPS Membership",
+    "date": "January 19, 2027",
+    "sort_date": "2027-01-19",
+    "time": "11:00 AM to 12:00 PM",
+    "location": "Webinar",
+    "description": "Learn about SMPS Membership Benefits!",
+    "is_virtual": true,
+    "detail_url": "https://smpsupstateny.starchapter.com/meetinginfo.php?id=271&ts=1796155518"
+  },
+  {
     "chapter": "SMPS San Diego",
     "state": "California",
     "region": "Pacific",
@@ -1167,7 +1180,7 @@
     "location": "SD Tech Center, 9605 Scranton Rd, San Diego, CA 92121",
     "description": "Women\u2019s sports are one of the fastest-growing sectors in athletics, and facility development is racing to keep pace. Join our panelists as they explore how these projects are prioritized, funded, and delivered.",
     "is_virtual": false,
-    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1796052704"
+    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1796180089"
   },
   {
     "chapter": "SMPS Colorado",
@@ -1233,6 +1246,19 @@
     "description": "Join SMPS Sacramento as we welcome the New Year and kick off the 2027 board term! Thank you to our industry partners for your support:",
     "is_virtual": false,
     "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=485&ts=1795584011"
+  },
+  {
+    "chapter": "SMPS Orange County",
+    "state": "California",
+    "region": "Pacific",
+    "title": "10th Annual California Economic Forecast",
+    "date": "January 26, 2027",
+    "sort_date": "2027-01-26",
+    "time": "11:30 AM to 1:30 PM (Pacific Time)",
+    "location": "W.E. O'Neil Construction, 2100 Main Street, Suite 300, Irvine, CA 92614",
+    "description": "What\u2019s next for California\u2019s economy? Find out at SMPS Orange County\u2019s Annual California Economic Forecast on January 26!",
+    "is_virtual": false,
+    "detail_url": "https://smpsoc.starchapter.com/meetinginfo.php?id=190&ts=1796095601"
   },
   {
     "chapter": "SMPS San Francisco",
@@ -1430,6 +1456,19 @@
     "detail_url": "https://smpssoutheastmi.starchapter.com/meetinginfo.php?id=296&ts=1792697497"
   },
   {
+    "chapter": "SMPS Austin",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "Mentor Prot\u00e9g\u00e9 Kick-Off Happy Hour 2027",
+    "date": "February 16, 2027",
+    "sort_date": "2027-02-16",
+    "time": "4:30 PM to 6:30 PM",
+    "location": "Postino Bryker Woods, 1615 W 35th St., Austin , TX 78703",
+    "description": "Invite Only - More Information to Come",
+    "is_virtual": false,
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=366&ts=1793636990"
+  },
+  {
     "chapter": "SMPS Seattle",
     "state": "Washington",
     "region": "Pacific",
@@ -1466,7 +1505,7 @@
     "location": "Renaissance Hotel Arboretum, 9721 Arboretum Blvd., Austin , TX 78759",
     "description": "Stay Tuned!",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=366&ts=1793636990"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=369&ts=1796167498"
   },
   {
     "chapter": "SMPS Orange County",
