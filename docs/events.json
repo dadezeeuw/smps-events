@@ -1,174 +1,5 @@
 [
   {
-    "chapter": "SMPS Ozarks",
-    "state": "Arkansas, Missouri",
-    "region": "Missouri Valley",
-    "title": "SMPS Ozarks Member Appreciation Event",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "6:00 PM to 8:00 PM",
-    "location": "The Fermentary Public House, 1000 W Monroe Ave Ste F, Lowell, AR 72745",
-    "description": "Celebrate 2026 with your fellow SMPS Ozarks members! Join us Thursday, December 3, from 6:00\u20138:00 PM for a complimentary member appreciation dinner and a first look at what's ahead for 2027. Members only, and space is limited!",
-    "is_virtual": false,
-    "detail_url": "https://smpsozarks.starchapter.com/meetinginfo.php?id=99&ts=1793749700"
-  },
-  {
-    "chapter": "SMPS Washington, DC",
-    "state": "District of Columbia, Maryland, Virginia",
-    "region": "Northeast",
-    "title": "SMPS DC Lunch and Leads Series \u2014 RFK Stadium: Our Team | Our Opportunities",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "11:30 AM to 1:30 PM",
-    "location": "Maggiano's Chevy Chase, 5333 Wisconsin Ave NW, Washington, DC 20015",
-    "description": "An engaging and informative Lunch & Leads program focused on the exciting RFK Stadium and surrounding area development.",
-    "is_virtual": false,
-    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=175&ts=1796239202"
-  },
-  {
-    "chapter": "SMPS North Florida",
-    "state": "Florida",
-    "region": "Southeast",
-    "title": "SMPS Holiday Party at Sweet Pete\u2019s",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "6:00 PM to 8:30 PM",
-    "location": "Sweet Pete's, 400 N Hogan St, Jacksonville, FL 32202",
-    "description": "Join SMPS North Florida for our 2026 Holiday Party on Dec. 3!",
-    "is_virtual": false,
-    "detail_url": "https://smpsnorthflorida.starchapter.com/meetinginfo.php?id=110&ts=1796054466"
-  },
-  {
-    "chapter": "SMPS Atlanta",
-    "state": "Georgia",
-    "region": "Southeast",
-    "title": "SMPS Atlanta Market Exchange: Literary Leaders Book Club Dare to Lead by Bren\u00e9 Brown",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "12:00 PM to 1:00 PM",
-    "location": "Virtual Zoom Meeting",
-    "description": "Join the Market Exchange: Literary Leaders Book Club as we discuss Dare to Lead by Bren\u00e9 Brown. Explore courageous leadership, vulnerability, trust, and the skills needed to build stronger teams and cultures. Bring your lunch and join fellow SMPS Atlanta ABOUT SMPS HEADQUARTERS The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb Sign Up For Our Newsletter Subscribe Sponsors TLC Engineering, Inc. \u00a9 2026 SMPS Atlanta All rights reserved. Terms of Use Privacy Policy Cancellation Policy Admin",
-    "is_virtual": true,
-    "detail_url": "https://smpsatl.starchapter.com/meetinginfo.php?id=397&ts=1791811329"
-  },
-  {
-    "chapter": "SMPS West Michigan",
-    "state": "Michigan",
-    "region": "Heartland",
-    "title": "Unlocking AEC Storytelling: Photography, Branding, and Authentic Testimonials",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "12:00 PM EST to 1:30 PM EST",
-    "location": "Zoom",
-    "description": "Master AEC Visuals, Branding, and Testimonials",
-    "is_virtual": true,
-    "detail_url": "https://smpswm.starchapter.com/meetinginfo.php?id=83&ts=1790358014"
-  },
-  {
-    "chapter": "SMPS St. Louis",
-    "state": "Missouri",
-    "region": "Missouri Valley",
-    "title": "Coffee Connections - December 2026 (IL)",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "8:30 AM CST to 9:30 AM CST",
-    "location": "June's Breakfast + Patio, 430 S Main St, Shiloh, IL 62269",
-    "description": "Join us over coffee for a conversation",
-    "is_virtual": false,
-    "detail_url": "https://smpsstlouis.starchapter.com/meetinginfo.php?id=291&ts=1795644407"
-  },
-  {
-    "chapter": "SMPS Greater Cincinnati",
-    "state": "Ohio",
-    "region": "Heartland",
-    "title": "GCSMPS Jingle & Jive Holiday Party",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "4:00 PM to 7:00 PM",
-    "location": "Element Eatery, 5350 Medpace Way #7, Cincinnati, OH 45227",
-    "description": "Celebrate the season with GCSMPS and give back while you\u2019re at it!",
-    "is_virtual": false,
-    "detail_url": "https://greatercincinnatismps.starchapter.com/meetinginfo.php?id=405&ts=1793376769"
-  },
-  {
-    "chapter": "SMPS Oregon",
-    "state": "Oregon",
-    "region": "Pacific",
-    "title": "Fireside Chat & Drag Bingo",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "4:30 PM to 6:30 PM",
-    "location": "R&H Construction, 2019 NW Wilson St., Portland, OR 97209",
-    "description": "Raise a glass, grab your bingo card and celebrate the season with SMPS Oregon! Enjoy festive food and drinks, prizes and Drag Bingo hosted by the fabulous Poison Waters, while connecting with our community and hearing from chapter leadership about what\u2019s",
-    "is_virtual": false,
-    "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=223&ts=1794944259"
-  },
-  {
-    "chapter": "SMPS Philadelphia",
-    "state": "Pennsylvania",
-    "region": "Northeast",
-    "title": "2026-27 CPSM Boot Camp",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "12:00 PM EST to 1:00 PM EST",
-    "location": "Zoom Meeting",
-    "description": "Preparing for the CPSM Exam is a commitment, and SMPS Philadelphia is here to help! Boot Camp will walk through the materials on a micro level, provide space for discussion for understanding, and connect you with others preparing for the exam!",
-    "is_virtual": true,
-    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=279&ts=1792592980"
-  },
-  {
-    "chapter": "SMPS Austin",
-    "state": "Texas",
-    "region": "Southern",
-    "title": "SMPS Austin Celebrates 25 Years",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "6:00 PM to 9:00 PM",
-    "location": "Powder Room, 301 W 5th Street, Austin , TX 78701",
-    "description": "Help us toast 25 great years!",
-    "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=325&ts=1770238586"
-  },
-  {
-    "chapter": "SMPS Houston",
-    "state": "Texas",
-    "region": "Southern",
-    "title": "SMPS Houston | Holiday Luncheon 2026 SOLD OUT: Mentor Program Graduation & Member Awards",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "11:00 AM to 1:00 PM",
-    "location": "The Junior League of Houston, 1811 Briar Oaks Lane, Houston, TX 77027",
-    "description": "SOLD OUT! Join us as we celebrate the year's mentors, graduates, and award winners from our One2One Mentor Program and chapter!",
-    "is_virtual": false,
-    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=203&ts=1796263671"
-  },
-  {
-    "chapter": "SMPS San Antonio",
-    "state": "Texas",
-    "region": "Southern",
-    "title": "Annual Members Only Holiday Luncheon + Donation Drive",
-    "date": "December 03, 2026",
-    "sort_date": "2026-12-03",
-    "time": "11:30 AM to 1:00 PM",
-    "location": "Centre Club (Weston Centre), 112 E Pecan Street, 30th Floor, San Antonio, TX 78205, Join us for the Annual Members Only Holiday Luncheon + Donation Drive",
-    "description": "Follow Us",
-    "is_virtual": false,
-    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=274&ts=1796077935"
-  },
-  {
-    "chapter": "SMPS Arizona",
-    "state": "Arizona",
-    "region": "Southwest",
-    "title": "Dinner Meal Service at St. Vicent de Paul",
-    "date": "December 04, 2026",
-    "sort_date": "2026-12-04",
-    "time": "3:00 PM to 6:00 PM",
-    "location": "St. Vincent de Paul, 1300 W Harrison Street, Phoenix, AZ 85007, Join SMPS Arizona for an evening of giving back as we volunteer at St. Vincent de Paul in downtown Phoenix. This is an opportunity to step away from the office, come together as a community, and make a meaningful difference by serving dinner to those in n",
-    "description": "",
-    "is_virtual": false,
-    "detail_url": "https://smpsarizona.starchapter.com/meetinginfo.php?id=297&ts=1795554342"
-  },
-  {
     "chapter": "SMPS Alaska",
     "state": "Alaska",
     "region": "Pacific",
@@ -180,19 +11,6 @@
     "description": "Join us for our annual member appreciation wreath-making event",
     "is_virtual": false,
     "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=158&ts=1791850737"
-  },
-  {
-    "chapter": "SMPS Tampa Bay",
-    "state": "Florida",
-    "region": "Southeast",
-    "title": "2027 Transportation Event - Connecting Tomorrow: Ideas and Innovation - Call for Presentations",
-    "date": "December 07, 2026",
-    "sort_date": "2026-12-07",
-    "time": "11:59 PM to 11:59 PM",
-    "location": "Call for Presentations",
-    "description": "Submit your Presentation idea to be a featured speaker!",
-    "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=570&ts=1796228528"
   },
   {
     "chapter": "SMPS Oklahoma",
@@ -439,7 +257,7 @@
     "location": "Zoom",
     "description": "Getting employees to engage on LinkedIn is a challenge many AEC marketers know well. How do you encourage busy technical professionals to share their work, engage with company content, and become active advocates for your firm?",
     "is_virtual": true,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=212&ts=1796062238"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=212&ts=1796343082"
   },
   {
     "chapter": "SMPS Southeast Michigan",
@@ -556,7 +374,7 @@
     "location": "Jason Aldean's Kitchen + Bar, 393 North Shore Drive, Pittsburgh, PA 15212",
     "description": "Join SMPS Pittsburgh for our Annual Ugly Sweater Holiday Party! Follow Us",
     "is_virtual": false,
-    "detail_url": "https://smpspittsburgh.starchapter.com/meetinginfo.php?id=160&ts=1796052792"
+    "detail_url": "https://smpspittsburgh.starchapter.com/meetinginfo.php?id=160&ts=1796395031"
   },
   {
     "chapter": "SMPS Palmetto",
@@ -699,7 +517,7 @@
     "location": "Skirball Cultural Center, 2701 N Sepulveda Blvd., Los Angeles, CA 90049",
     "description": "Celebrate 40 years of the Leonardo Awards with SMPS/LA, honoring AEC leaders, marketing excellence, and the year together in style",
     "is_virtual": false,
-    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1796076964"
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1796504556"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -715,6 +533,19 @@
     "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=296&ts=1795211822"
   },
   {
+    "chapter": "SMPS North Florida",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "Coffee Connections",
+    "date": "December 16, 2026",
+    "sort_date": "2026-12-16",
+    "time": "8:30 AM to 9:30 AM",
+    "location": "Lucky Goat Coffee, 10618 Deerwood Park Blvd #1, Jacksonville, FL 32256",
+    "description": "Join us for a cup of coffee and casual networking!",
+    "is_virtual": false,
+    "detail_url": "https://smpsnorthflorida.starchapter.com/meetinginfo.php?id=112&ts=1796415247"
+  },
+  {
     "chapter": "SMPS Tampa Bay",
     "state": "Florida",
     "region": "Southeast",
@@ -725,7 +556,7 @@
     "location": "Webb's City Cellar by Green Bench Brewery, 1133 Baum Ave N, St Petersburg, FL 33705",
     "description": "Join us to celebrate our chapter's year and the holidays!",
     "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=571&ts=1796217659"
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=571&ts=1796401716"
   },
   {
     "chapter": "SMPS Boston",
@@ -819,6 +650,45 @@
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=528&ts=1794627377"
   },
   {
+    "chapter": "SMPS Philadelphia",
+    "state": "Pennsylvania",
+    "region": "Northeast",
+    "title": "Chapter Awards Nominations Due",
+    "date": "December 18, 2026",
+    "sort_date": "2026-12-18",
+    "time": "12:00 PM EST to 12:00 PM EST",
+    "location": "Complete Nominations at the Link Below!",
+    "description": "Nominations for our 2026 Chapter Awards are due at Noon on December 18th! Know a member whose contributions deserve recognition? Submit a nomination and help us celebrate their work.",
+    "is_virtual": false,
+    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=287&ts=1796304351"
+  },
+  {
+    "chapter": "SMPS Tampa Bay",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "2027 Transportation Event - Connecting Tomorrow: Ideas and Innovation - Call for Presentations",
+    "date": "December 21, 2026",
+    "sort_date": "2026-12-21",
+    "time": "11:59 PM to 11:59 PM",
+    "location": "Call for Presentations",
+    "description": "Submit your Presentation idea to be a featured speaker!",
+    "is_virtual": false,
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=570&ts=1796401669"
+  },
+  {
+    "chapter": "SMPS New York",
+    "state": "New York",
+    "region": "Northeast",
+    "title": "SMPS-NY 2026 End-of-Year Town Hall",
+    "date": "December 22, 2026",
+    "sort_date": "2026-12-22",
+    "time": "12:00 PM to 1:00 PM",
+    "location": "Virtual",
+    "description": "Join incoming SMPS-NY President Taylor Arias for our 2026 End-of-Year Town Hall. Meet the incoming Board and Committee Chairs, learn about the chapter\u2019s new leadership structure, and discover what\u2019s ahead for SMPS-NY in 2027.",
+    "is_virtual": true,
+    "detail_url": "https://smpsny.starchapter.com/meetinginfo.php?id=182&ts=1796418266"
+  },
+  {
     "chapter": "SMPS Nebraska",
     "state": "Nebraska",
     "region": "Missouri Valley",
@@ -871,6 +741,19 @@
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=517&ts=1789192972"
   },
   {
+    "chapter": "SMPS Southeast Louisiana",
+    "state": "Louisiana",
+    "region": "Southern",
+    "title": "Curiosity on Tap: The Future Is on the Drawing Board",
+    "date": "January 07, 2027",
+    "sort_date": "2027-01-07",
+    "time": "4:00 PM CST to 6:00 PM CST",
+    "location": "Byblos, 1000 S Clearview Pkwy Suite 1016, Elmwood, LA 70123, https://www.byblosrestaurants.com/menu-elmwood",
+    "description": "More than a happy hour! Meet your 2027 Board, explore committee opportunities, and help shape the future of SMPS SeLA through conversation and collaboration.",
+    "is_virtual": false,
+    "detail_url": "https://smpssela.starchapter.com/meetinginfo.php?id=518&ts=1794851088"
+  },
+  {
     "chapter": "SMPS Boston",
     "state": "Massachusetts",
     "region": "Northeast",
@@ -881,7 +764,7 @@
     "location": "Back Bay Social, 867 Boylston Street, Boston, MA 02116",
     "description": "This year's celebration brings together AEC marketing and business development professionals for an evening of festive drinks, delicious bites, and meaningful connections.",
     "is_virtual": false,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=208&ts=1794599387"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=208&ts=1796410363"
   },
   {
     "chapter": "SMPS Palmetto",
@@ -923,6 +806,19 @@
     "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=828&Itemid=115&year=2027&month=01&day=12&title=behind-the-mea-win&uid=78b41e8e356a27efd5b0a120e4b8e32e"
   },
   {
+    "chapter": "SMPS Washington, DC",
+    "state": "District of Columbia, Maryland, Virginia",
+    "region": "Northeast",
+    "title": "The Pivotal Project Playbook: Turning a Big Win into Long-Term Brand Impact",
+    "date": "January 12, 2027",
+    "sort_date": "2027-01-12",
+    "time": "1:00 PM to 2:15 PM",
+    "location": "Zoom meeting. Link to be sent prior to event.",
+    "description": "This virtual panel explores how firms can turn a pivotal project win into lasting brand visibility and stronger market positioning through early storytelling, strategic content capture, and collaboration between marketing and technical teams. This session",
+    "is_virtual": true,
+    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=177&ts=1796406405"
+  },
+  {
     "chapter": "SMPS Indiana",
     "state": "Indiana",
     "region": "Heartland",
@@ -946,7 +842,7 @@
     "location": "Ralph's on the Park, 900 City Park Avenue, New Orleans, LA 70119, http://www.ralphsonthepark.com",
     "description": "Join Matt Wolfe of GNO, Inc. to explore economic trends, regional growth, and emerging opportunities for Southeast Louisiana\u2019s AEC industry.",
     "is_virtual": false,
-    "detail_url": "https://smpssela.starchapter.com/meetinginfo.php?id=518&ts=1794851088"
+    "detail_url": "https://smpssela.starchapter.com/meetinginfo.php?id=520&ts=1796418371"
   },
   {
     "chapter": "SMPS Las Vegas",
@@ -1043,14 +939,14 @@
     "chapter": "SMPS Alaska",
     "state": "Alaska",
     "region": "Pacific",
-    "title": "Alaska LNG Project Update and What It Means for Alaska\u2019s AEC Industry",
+    "title": "Alaska LNG Project Update and What It Means for Alaska\u2019s A/E/C Industry",
     "date": "January 19, 2027",
     "sort_date": "2027-01-19",
     "time": "11:30 AM AKST to 1:00 PM AKST",
     "location": "The Dena\u2019ina Center, 600 W. Seventh Avenue, Anchorage, AK 99501",
     "description": "Join us for an industry update on the Alaska LNG program",
     "is_virtual": false,
-    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1796293546"
+    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1796349236"
   },
   {
     "chapter": "SMPS Upstate New York",
@@ -1102,7 +998,7 @@
     "location": "Urban Lodge Brewing Co., 47 Purnell Pl, Manchester, CT 06040",
     "description": "A strategic approach to repurposing content across platforms, campaigns, and client conversations.",
     "is_virtual": false,
-    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=300&ts=1795037843"
+    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=300&ts=1796310683"
   },
   {
     "chapter": "SMPS Philadelphia",
@@ -1126,9 +1022,9 @@
     "sort_date": "2027-01-20",
     "time": "11:30 AM to 1:00 PM",
     "location": "Associated General Contractors, 3825 Dacoma Street, Houston, TX 77092",
-    "description": "Save the date!",
+    "description": "Registration is now open! Join SMPS Houston and AGC Houston for the 2027 Economic Forecast featuring Robert Morales, Senior Consultant with FMI.",
     "is_virtual": false,
-    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=219&ts=1793391517"
+    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=219&ts=1796341577"
   },
   {
     "chapter": "SMPS Seattle",
@@ -1168,6 +1064,19 @@
     "description": "What\u2019s next for California\u2019s economy? Find out at SMPS Orange County\u2019s Annual California Economic Forecast on January 26!",
     "is_virtual": false,
     "detail_url": "https://smpsoc.starchapter.com/meetinginfo.php?id=190&ts=1796095601"
+  },
+  {
+    "chapter": "SMPS Tampa Bay",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "CREating Connections: Lightning Game",
+    "date": "January 26, 2027",
+    "sort_date": "2027-01-26",
+    "time": "5:00 PM to 7:00 PM",
+    "location": "Benchmark International Arena, 401 Channelside Dr., Tampa, FL 33602",
+    "description": "CREating Connections returns January 2027!",
+    "is_virtual": false,
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=574&ts=1796310976"
   },
   {
     "chapter": "SMPS San Francisco",
@@ -1222,6 +1131,19 @@
     "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=286&ts=1795641777"
   },
   {
+    "chapter": "SMPS Austin",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "2027 SMPS Austin Meet the Board Networking Happy Hour",
+    "date": "January 27, 2027",
+    "sort_date": "2027-01-27",
+    "time": "4:30 PM to 6:30 PM",
+    "location": "The Brewtorium Brewery & Kitchen, 6015 Dillard Cir A, Austin, TX  78752",
+    "description": "Register Now!",
+    "is_virtual": false,
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=325&ts=1770238586"
+  },
+  {
     "chapter": "SMPS Houston",
     "state": "Texas",
     "region": "Southern",
@@ -1245,7 +1167,7 @@
     "location": "The Shop Club, 9100 John W. Carpenter Fwy, Dallas, TX 75247",
     "description": "Join SMPS North Texas and CMAA North Texas for a special transportation-focused event bringing together industry and public-sector leaders to explore the future of mobility across North Texas",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=325&ts=1794604580"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=325&ts=1796337884"
   },
   {
     "chapter": "SMPS Austin",
@@ -1258,7 +1180,7 @@
     "location": "Renaissance Hotel Arboretum, 9721 Arboretum Blvd., Austin , TX 78759",
     "description": "Stay Tuned!",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=355&ts=1793744260"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=370&ts=1796316113"
   },
   {
     "chapter": "SMPS San Diego",
@@ -1290,14 +1212,14 @@
     "chapter": "SMPS Boston",
     "state": "Massachusetts",
     "region": "Northeast",
-    "title": "SAVE THE DATE: They Just Don't Get It: Bridging Multigenerational Tug-o-war",
+    "title": "They Just Don't Get It: Bridging Multigenerational Tug-o-war",
     "date": "February 03, 2027",
     "sort_date": "2027-02-03",
     "time": "12:00 PM to 1:00 PM",
     "location": "Zoom",
     "description": "Join communication strategist Skot Waldron for a fast-paced webinar on breaking generational stereotypes and using empathy to unlock seamless teamwork from Gen Z to Baby Boomers. Although payments and contributions to the Boston Chapter of SMPS are not tax deductible as charitable contributions for federal income tax purposes, they may be deductible as business expenses under other provisions of the Internal Revenue Code.",
     "is_virtual": true,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=207&ts=1793977338"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=207&ts=1796350341"
   },
   {
     "chapter": "SMPS Seattle",
@@ -1324,6 +1246,19 @@
     "description": "Category: NOCO",
     "is_virtual": false,
     "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=830&Itemid=115&year=2027&month=02&day=05&title=save-the-date-noco--agc-hockey-game&uid=aefac887407bbdcb08e548a0fae268aa"
+  },
+  {
+    "chapter": "SMPS San Antonio",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "February Market Luncheon",
+    "date": "February 09, 2027",
+    "sort_date": "2027-02-09",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "The Witte Museum - Dawson Family Hall, 3801 Broadway, San Antonio, TX 78209",
+    "description": "Join us for the February Market Luncheon!",
+    "is_virtual": false,
+    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=275&ts=1796401587"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -1476,8 +1411,8 @@
     "date": "March 15, 2027",
     "sort_date": "2027-03-15",
     "time": "2:30 PM to 5:30 PM",
-    "location": "Hyatt Regency Irvine, 17900 Jamboree Rd, Irvine, CA 92614, https://djcoregon.com/event/phenoms-and-icons/",
-    "description": "Lead with confidence. Achieve with impact. Register for SMPS PRC today! Calendar of Events Industry Events DJC Phenoms & Icons Celebration December 9, 2026 | The Sentinel + 5 PM to 8 PM Learn More: Registration Help If you are a new or reinstated member, please email info@smpsoregon.org for assistance completing your registration. The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb",
+    "location": "Hyatt Regency Irvine, 17900 Jamboree Rd, Irvine, CA 92614",
+    "description": "Lead with confidence. Achieve with impact. Register for SMPS PRC today!",
     "is_virtual": false,
     "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=224&ts=1796257988"
   },
@@ -1493,6 +1428,19 @@
     "description": "Do you want to increase your BD and marketing team\u2019s capacity and efficiency? Look no further than utilizing your Customer Relationship Management (CRM) system",
     "is_virtual": false,
     "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=329&ts=1794938348"
+  },
+  {
+    "chapter": "SMPS San Antonio",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "April Market Luncheon",
+    "date": "April 06, 2027",
+    "sort_date": "2027-04-06",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "The Witte Museum - Dawson Family Hall, 3801 Broadway, San Antonio, TX 78209",
+    "description": "Join us for the April Market Luncheon!",
+    "is_virtual": false,
+    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=276&ts=1796403505"
   },
   {
     "chapter": "SMPS Central Pennsylvania",
@@ -1521,6 +1469,19 @@
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=367&ts=1793637230"
   },
   {
+    "chapter": "SMPS Oregon",
+    "state": "Oregon",
+    "region": "Pacific",
+    "title": "2027 Market Mixer - Save the Date!",
+    "date": "April 27, 2027",
+    "sort_date": "2027-04-27",
+    "time": "4:00 PM to 7:00 PM",
+    "location": "The Avenue, 631 NE Grand Ave, Portland, OR 97232, https://djcoregon.com/event/phenoms-and-icons/",
+    "description": "Bringing together A/E/C professionals from across the region for an evening centered on meaningful conversations, industry insight, and connection. Calendar of Events Industry Events DJC Phenoms & Icons Celebration December 9, 2026 | The Sentinel + 5 PM to 8 PM Learn More: Registration Help If you are a new or reinstated member, please email info@smpsoregon.org for assistance completing your registration. The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb",
+    "is_virtual": false,
+    "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=225&ts=1796420823"
+  },
+  {
     "chapter": "SMPS Austin",
     "state": "Texas",
     "region": "Southern",
@@ -1534,6 +1495,45 @@
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=368&ts=1793637420"
   },
   {
+    "chapter": "SMPS San Antonio",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "June Market Luncheon",
+    "date": "June 08, 2027",
+    "sort_date": "2027-06-08",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "The Witte Museum - Dawson Family Hall, 3801 Broadway, San Antonio, TX 78209",
+    "description": "Join us for the June Market Luncheon!",
+    "is_virtual": false,
+    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=277&ts=1796403577"
+  },
+  {
+    "chapter": "SMPS San Antonio",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "August Market Luncheon",
+    "date": "August 10, 2027",
+    "sort_date": "2027-08-10",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "The Witte Museum - Dawson Family Hall, 3801 Broadway, San Antonio, TX 78209",
+    "description": "Join us for the August Market Luncheon!",
+    "is_virtual": false,
+    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=278&ts=1796403551"
+  },
+  {
+    "chapter": "SMPS San Antonio",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "October Market Luncheon",
+    "date": "October 12, 2027",
+    "sort_date": "2027-10-12",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "The Witte Museum - Dawson Family Hall, 3801 Broadway, San Antonio, TX 78209",
+    "description": "Join us for the October Market Luncheon! Follow Us",
+    "is_virtual": false,
+    "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=279&ts=1796403530"
+  },
+  {
     "chapter": "SMPS Central Pennsylvania",
     "state": "Pennsylvania",
     "region": "Northeast",
@@ -1544,6 +1544,6 @@
     "location": "Annual Chapter Sponsorship",
     "description": "Become an SMPS Central Pennsylvania Annual Sponsor! Thank you to our 2026 Annual Sponsors!",
     "is_virtual": false,
-    "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=441&ts=1796239965"
+    "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=441&ts=1796318491"
   }
 ]
