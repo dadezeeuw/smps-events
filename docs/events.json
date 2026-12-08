@@ -1,57 +1,5 @@
 [
   {
-    "chapter": "SMPS Alaska",
-    "state": "Alaska",
-    "region": "Pacific",
-    "title": "Holiday Wreath Making",
-    "date": "December 07, 2026",
-    "sort_date": "2026-12-07",
-    "time": "5:00 PM AKST to 7:00 PM AKST",
-    "location": "Dimond Greenhouses, 1050 W Dimond Blvd, Anchorage, AK 99515",
-    "description": "Join us for our annual member appreciation wreath-making event",
-    "is_virtual": false,
-    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=158&ts=1791850737"
-  },
-  {
-    "chapter": "SMPS Oklahoma",
-    "state": "Oklahoma",
-    "region": "Southern",
-    "title": "Holiday Table Talk TULSA",
-    "date": "December 07, 2026",
-    "sort_date": "2026-12-07",
-    "time": "11:30 AM to 1:00 PM",
-    "location": "Los Cabos, 151 Bass Pro Dr, Broken Arrow, OK 74012",
-    "description": "Make your holiday lunch count! Join us for good food, great company and a chance to give back to our communities.",
-    "is_virtual": false,
-    "detail_url": "https://smpsoklahoma.starchapter.com/meetinginfo.php?id=197&ts=1796085883"
-  },
-  {
-    "chapter": "SMPS Oklahoma",
-    "state": "Oklahoma",
-    "region": "Southern",
-    "title": "Holiday Table Talk OKC",
-    "date": "December 07, 2026",
-    "sort_date": "2026-12-07",
-    "time": "11:30 AM to 1:00 PM",
-    "location": "Malfi Encoteca, 201 NW 10th St, Oklahoma City, OK 73103",
-    "description": "Make your holiday lunch count! Join us for good food, great company and a chance to give back to our communities.",
-    "is_virtual": false,
-    "detail_url": "https://smpsoklahoma.starchapter.com/meetinginfo.php?id=198&ts=1796085901"
-  },
-  {
-    "chapter": "SMPS North Texas",
-    "state": "Texas",
-    "region": "Southern",
-    "title": "SMPS North Texas Annual Week of Giving",
-    "date": "December 07, 2026",
-    "sort_date": "2026-12-07",
-    "time": "11:30 AM to 1:00 PM",
-    "location": "Multiple Locations",
-    "description": "TX SMPS Annual Week of Giving 2026",
-    "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=328&ts=1796075433"
-  },
-  {
     "chapter": "SMPS Arizona",
     "state": "Arizona",
     "region": "Southwest",
@@ -88,7 +36,7 @@
     "location": "Urban Roast, 201 Datura Street, West Palm Beach, FL 33401",
     "description": "Building joy. Giving back. Breaking ground on 2027.",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=242&ts=1794343584"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=242&ts=1796653982"
   },
   {
     "chapter": "SMPS Columbus",
@@ -153,7 +101,7 @@
     "location": "Market Place Kitchen & Bar, 3331 Berlin Tpke, Newington, CT 06111, Join SMPS CT for a lively luncheon with Chris Abel!",
     "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=286&ts=1796238302"
+    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=286&ts=1796673589"
   },
   {
     "chapter": "SMPS Boston",
@@ -333,7 +281,7 @@
     "sort_date": "2026-12-10",
     "time": "11:30 AM to 1:00 PM",
     "location": "Canopy Realtor Association, 1120 Pearl Park Way, Room 101B, Charlotte, NC 28204, https://www.carolinahome.com/",
-    "description": "Join parks and recreation leaders for a conversation about the changing needs of our communities. Our Partners",
+    "description": "Join parks and recreation leaders for a conversation about the changing needs of our communities.",
     "is_virtual": false,
     "detail_url": "https://smpscharlotte.starchapter.com/meetinginfo.php?id=427&ts=1794856001"
   },
@@ -400,7 +348,7 @@
     "location": "Four Seasons Hotel, 100 Demonbreun St, Nashville, TN 37201",
     "description": "Tennessee is growing, and the decisions we make today will shape how our communities, infrastructure, and economy evolve for generations to come. Meeting that challenge will take more than individual expertise. It will take an industry working together. Follow us! Join our mailing list Subscribe \u00a9 2026 SMPS Nashville All rights reserved. Press Terms of Use Privacy Policy Member Area Site Map Admin",
     "is_virtual": false,
-    "detail_url": "https://smpsnashville.starchapter.com/meetinginfo.php?id=289&ts=1796160947"
+    "detail_url": "https://smpsnashville.starchapter.com/meetinginfo.php?id=289&ts=1796672780"
   },
   {
     "chapter": "SMPS Houston",
@@ -488,10 +436,10 @@
     "date": "December 15, 2026",
     "sort_date": "2026-12-15",
     "time": "8:30 AM to 10:00 AM",
-    "location": "Weis Builders, 2 Meridian Crossings STE 500, Minneapolis, MN 55423, https://www.weisbuilders.com/",
+    "location": "Weis Builders, 2 Meridian Crossings (1st Floor Board Room), Minneapolis, MN 55423, https://www.weisbuilders.com/",
     "description": "Join SMPS-TC for coffee and conversation at Weis Builders in Minneapolis!",
     "is_virtual": false,
-    "detail_url": "https://smpstc.starchapter.com/meetinginfo.php?id=272&ts=1794269191"
+    "detail_url": "https://smpstc.starchapter.com/meetinginfo.php?id=272&ts=1796660414"
   },
   {
     "chapter": "SMPS Wisconsin",
@@ -517,7 +465,7 @@
     "location": "Skirball Cultural Center, 2701 N Sepulveda Blvd., Los Angeles, CA 90049",
     "description": "Celebrate 40 years of the Leonardo Awards with SMPS/LA, honoring AEC leaders, marketing excellence, and the year together in style",
     "is_virtual": false,
-    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1796504556"
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1796679123"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -757,6 +705,19 @@
     "chapter": "SMPS Boston",
     "state": "Massachusetts",
     "region": "Northeast",
+    "title": "Catie's Closet Coat Drive",
+    "date": "January 07, 2027",
+    "sort_date": "2027-01-07",
+    "time": "12:00 AM to 11:59 PM",
+    "location": "Multiple Locations",
+    "description": "The SMPS Boston Outreach Committee is collecting coats for Catie\u2019s Closet from December 1st to January 7th!",
+    "is_virtual": false,
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=216&ts=1796696909"
+  },
+  {
+    "chapter": "SMPS Boston",
+    "state": "Massachusetts",
+    "region": "Northeast",
     "title": "SMPS Boston 2027 Holiday Party",
     "date": "January 07, 2027",
     "sort_date": "2027-01-07",
@@ -972,7 +933,7 @@
     "location": "SD Tech Center, 9605 Scranton Rd, San Diego, CA 92121",
     "description": "Women\u2019s sports are one of the fastest-growing sectors in athletics, and facility development is racing to keep pace. Join our panelists as they explore how these projects are prioritized, funded, and delivered.",
     "is_virtual": false,
-    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1796180089"
+    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1796680822"
   },
   {
     "chapter": "SMPS Colorado",
@@ -1024,7 +985,7 @@
     "location": "Associated General Contractors, 3825 Dacoma Street, Houston, TX 77092",
     "description": "Registration is now open! Join SMPS Houston and AGC Houston for the 2027 Economic Forecast featuring Robert Morales, Senior Consultant with FMI.",
     "is_virtual": false,
-    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=219&ts=1796341577"
+    "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=219&ts=1796691377"
   },
   {
     "chapter": "SMPS Seattle",
@@ -1051,6 +1012,19 @@
     "description": "Join SMPS Sacramento as we welcome the New Year and kick off the 2027 board term! Thank you to our industry partners for your support:",
     "is_virtual": false,
     "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=485&ts=1795584011"
+  },
+  {
+    "chapter": "SMPS Austin",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "The Visibility Advantage: Brand Fundamentals for AEC Firms",
+    "date": "January 21, 2027",
+    "sort_date": "2027-01-21",
+    "time": "11:45 AM to 1:00 PM",
+    "location": "TBD",
+    "description": "Learn how stronger brand visibility can help your AEC firm **stand out, build trust, and stay top of mind** before the next RFP is released.",
+    "is_virtual": false,
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=325&ts=1770238586"
   },
   {
     "chapter": "SMPS Orange County",
@@ -1089,7 +1063,20 @@
     "location": "TBD",
     "description": "Stay tuned for more information.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1795217030"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1796688740"
+  },
+  {
+    "chapter": "SMPS Chicago",
+    "state": "Illinois",
+    "region": "Heartland",
+    "title": "SMPS A Toast to What's Next",
+    "date": "January 27, 2027",
+    "sort_date": "2027-01-27",
+    "time": "5:30 PM CST to 8:30 PM CST",
+    "location": "Gibsons Bar & Steakhouse, 5464 N River Rd., Rosemont, IL 60018, https://gibsonssteakhouse.com/gibsons-rosemont/",
+    "description": "Start the Year on a High Note - With Great Company and Even Better Connections. Platinum Sponsors Gold Sponsors Silver Sponsors",
+    "is_virtual": false,
+    "detail_url": "https://smpschi.starchapter.com/meetinginfo.php?id=271&ts=1796699283"
   },
   {
     "chapter": "SMPS Greater Cincinnati",
@@ -1141,7 +1128,7 @@
     "location": "The Brewtorium Brewery & Kitchen, 6015 Dillard Cir A, Austin, TX  78752",
     "description": "Register Now!",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=325&ts=1770238586"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=371&ts=1796662159"
   },
   {
     "chapter": "SMPS Houston",
@@ -1168,6 +1155,32 @@
     "description": "Join SMPS North Texas and CMAA North Texas for a special transportation-focused event bringing together industry and public-sector leaders to explore the future of mobility across North Texas",
     "is_virtual": false,
     "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=325&ts=1796337884"
+  },
+  {
+    "chapter": "SMPS Twin Cities",
+    "state": "Minnesota",
+    "region": "Heartland",
+    "title": "Prove It: Making the Case for Proposal Resources",
+    "date": "January 28, 2027",
+    "sort_date": "2027-01-28",
+    "time": "9:00 AM to 11:00 PM",
+    "location": "TKDA, 3311 E Old Shakopee Road, Suite 300, Bloomington, MN 55425, https://www.tkda.com/",
+    "description": "What does your proposal effort really cost, and how can you make sure your firm sees its value? Join us for a hands-on workshop featuring real-world examples, practical exercises, and peer insights to uncover the true investment behind every pursuit. Walk",
+    "is_virtual": false,
+    "detail_url": "https://smpstc.starchapter.com/meetinginfo.php?id=273&ts=1796670528"
+  },
+  {
+    "chapter": "SMPS Charlotte",
+    "state": "North Carolina",
+    "region": "Southeast",
+    "title": "4th Annual SMPS Charlotte Signature Event + Kickoff Social: Apr\u00e8s-Ski Night",
+    "date": "January 28, 2027",
+    "sort_date": "2027-01-28",
+    "time": "4:30 PM to 7:30 PM",
+    "location": "Clancy & Theys, 2218 Toomey Ave, Suite 110, Charlotte, NC 28203, https://www.clancytheys.com/",
+    "description": "SMPS Charlotte is turning the Queen City into a mountain retreat for our 4th Annual Signature Event and the kickoff to our 2027 Programming Year. Our Partners",
+    "is_virtual": false,
+    "detail_url": "https://smpscharlotte.starchapter.com/meetinginfo.php?id=429&ts=1796670125"
   },
   {
     "chapter": "SMPS Austin",
@@ -1352,6 +1365,19 @@
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=366&ts=1793636990"
   },
   {
+    "chapter": "SMPS South Florida",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "Behind the Build: Miami\u2019s I-395/S.R. 836/I-95 Signature Bridge Tour",
+    "date": "February 17, 2027",
+    "sort_date": "2027-02-17",
+    "time": "10:30 AM to 1:00 PM",
+    "location": "Miami\u2019s I-395 Signature Bridge Project Site, NE 13th Street (Project Site parking lot)",
+    "description": "Miami, FL Connecting the AEC Industry to the Engineering Excellence, Innovative Design, and Construction Expertise Behind Miami\u2019s Next Icon.",
+    "is_virtual": false,
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=243&ts=1796736353"
+  },
+  {
     "chapter": "SMPS Seattle",
     "state": "Washington",
     "region": "Pacific",
@@ -1427,7 +1453,7 @@
     "location": "TBD",
     "description": "Do you want to increase your BD and marketing team\u2019s capacity and efficiency? Look no further than utilizing your Customer Relationship Management (CRM) system",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=329&ts=1794938348"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=329&ts=1796686451"
   },
   {
     "chapter": "SMPS San Antonio",
