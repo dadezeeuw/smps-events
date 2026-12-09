@@ -1,70 +1,5 @@
 [
   {
-    "chapter": "SMPS Arizona",
-    "state": "Arizona",
-    "region": "Southwest",
-    "title": "Movers + Shakers: Blind Date with a Book RESCHEULED!",
-    "date": "December 08, 2026",
-    "sort_date": "2026-12-08",
-    "time": "5:30 PM to 7:00 PM",
-    "location": "First Draft Book Bar, 300 West Camelback Road, Phoenix, AZ 85013",
-    "description": "New venue, same great bookish fun! Calling all book lovers, it's time to find your next great match! Whether you read for fun, learning, or a little escapism, bring a wrapped book to swap, grab a coffee, and connect with fellow bookworms",
-    "is_virtual": false,
-    "detail_url": "https://smpsarizona.starchapter.com/meetinginfo.php?id=296&ts=1795467219"
-  },
-  {
-    "chapter": "SMPS Washington, DC",
-    "state": "District of Columbia, Maryland, Virginia",
-    "region": "Northeast",
-    "title": "SMPS DC New & Prospective Member Orientation Breakfast",
-    "date": "December 08, 2026",
-    "sort_date": "2026-12-08",
-    "time": "9:00 AM to 11:00 AM",
-    "location": "Perkins Eastman, One Thomas Circle, NW Second Floor, Washington, DC 20005",
-    "description": "If you\u2019re new to SMPS, thinking about becoming a member, or just looking for a refresher on member benefits, join this complimentary breakfast program to hear from current SMPS DC members and Board members about everything the chapter has to offer.",
-    "is_virtual": false,
-    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=174&ts=1793044576"
-  },
-  {
-    "chapter": "SMPS South Florida",
-    "state": "Florida",
-    "region": "Southeast",
-    "title": "Holiday Cheer: Designed for Construction!",
-    "date": "December 08, 2026",
-    "sort_date": "2026-12-08",
-    "time": "5:30 PM to 8:30 PM",
-    "location": "Urban Roast, 201 Datura Street, West Palm Beach, FL 33401",
-    "description": "Building joy. Giving back. Breaking ground on 2027.",
-    "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=242&ts=1796653982"
-  },
-  {
-    "chapter": "SMPS Columbus",
-    "state": "Ohio",
-    "region": "Heartland",
-    "title": "SMPS Columbus Holiday Party",
-    "date": "December 08, 2026",
-    "sort_date": "2026-12-08",
-    "time": "4:00 PM to 6:00 PM",
-    "location": "Woodland's Backyard, 668 Grandview Avenue, Columbus, OH 43215",
-    "description": "",
-    "is_virtual": false,
-    "detail_url": "https://smpscolumbus.starchapter.com/meetinginfo.php?id=181&ts=1794326156"
-  },
-  {
-    "chapter": "SMPS Philadelphia",
-    "state": "Pennsylvania",
-    "region": "Northeast",
-    "title": "Members Making a Difference: Serving Together at Philly House",
-    "date": "December 08, 2026",
-    "sort_date": "2026-12-08",
-    "time": "11:45 AM EST to 7:00 PM EST",
-    "location": "Philly House - Please choose your serving time to register, 302 N. 13th Street, Philadelphia, PA 19107",
-    "description": "Give back to Philadelphia alongside your SMPS Philly community. On Tuesday, December 8, we\u2019re taking our spirit of service into the community at Philly House, where volunteers will serve lunch or dinner to guests.",
-    "is_virtual": false,
-    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=283&ts=1793629851"
-  },
-  {
     "chapter": "SMPS San Francisco",
     "state": "California",
     "region": "Pacific",
@@ -153,7 +88,7 @@
     "location": "Eaglewood Golf Course Clubhouse, 1110 E Eaglewood Dr, North Salt Lake, UT 84054",
     "description": "SMPS Utah Annual Holiday Gala",
     "is_virtual": false,
-    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=476&ts=1796150478"
+    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=476&ts=1796806553"
   },
   {
     "chapter": "SMPS Central Florida",
@@ -166,7 +101,7 @@
     "location": "The Citrus Club, 255 South Orange Avenue, Suite 1800, Orlando, FL 32801",
     "description": "Join SMPS Central Florida as industry leaders discuss how aerospace, defense, port operations, cruise activity, transportation infrastructure, and economic development are shaping the future of Brevard County and the Space Coast.",
     "is_virtual": false,
-    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=665&ts=1795979992"
+    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=665&ts=1796776374"
   },
   {
     "chapter": "SMPS Indiana",
@@ -179,7 +114,7 @@
     "location": "Virtual",
     "description": "Join SMPS Indiana and peers from Northeast Ohio, Kentucky, Southeast Michigan, and Greater Cincinnati for a candid coffee conversation about what worked, what didn\u2019t, and what\u2019s next. Bring a bold opinion, a lesson learned, or an idea you\u2019d love to try.",
     "is_virtual": true,
-    "detail_url": "https://smpsindiana.starchapter.com/meetinginfo.php?id=416&ts=1796233303"
+    "detail_url": "https://smpsindiana.starchapter.com/meetinginfo.php?id=416&ts=1796745859"
   },
   {
     "chapter": "SMPS Southeast Louisiana",
@@ -409,11 +344,11 @@
     "title": "Open board meeting",
     "date": "December 14, 2026",
     "sort_date": "2026-12-14",
-    "time": "12:00 PM - 1:00 PM",
+    "time": "12:30 PM - 2:00 PM",
     "location": "Virtual",
     "description": "Free and open to all active members",
     "is_virtual": true,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=642&ts=1795216149"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=642&ts=1796807382"
   },
   {
     "chapter": "SMPS Central Florida",
@@ -712,7 +647,7 @@
     "location": "Multiple Locations",
     "description": "The SMPS Boston Outreach Committee is collecting coats for Catie\u2019s Closet from December 1st to January 7th!",
     "is_virtual": false,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=216&ts=1796696909"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=216&ts=1796743483"
   },
   {
     "chapter": "SMPS Boston",
@@ -804,6 +739,19 @@
     "description": "Join Matt Wolfe of GNO, Inc. to explore economic trends, regional growth, and emerging opportunities for Southeast Louisiana\u2019s AEC industry.",
     "is_virtual": false,
     "detail_url": "https://smpssela.starchapter.com/meetinginfo.php?id=520&ts=1796418371"
+  },
+  {
+    "chapter": "SMPS Boston",
+    "state": "Massachusetts",
+    "region": "Northeast",
+    "title": "New & Prospective Member Orientation",
+    "date": "January 12, 2027",
+    "sort_date": "2027-01-12",
+    "time": "12:00 PM to 1:00 PM",
+    "location": "Zoom",
+    "description": "Are you new to SMPS Boston or looking to become a member? Join us for an informational session on SMPS Boston\u2019s purpose, what we offer, and how to capitalize on your membership.",
+    "is_virtual": true,
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=215&ts=1796753300"
   },
   {
     "chapter": "SMPS Las Vegas",
@@ -962,6 +910,19 @@
     "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=300&ts=1796310683"
   },
   {
+    "chapter": "SMPS Tampa Bay",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "Hot Cocoa Social | Meet the Board",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "9:00 AM to 11:00 AM",
+    "location": "AIM Engineering (parking at Fort Brooke Garage), 201 E Kennedy Blvd, Suite 1800, Tampa , FL 33602",
+    "description": "Join us for hot chocolate and meet the 2027 SMPS Tampa Bay Board!",
+    "is_virtual": false,
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=573&ts=1796760878"
+  },
+  {
     "chapter": "SMPS Philadelphia",
     "state": "Pennsylvania",
     "region": "Northeast",
@@ -1059,11 +1020,11 @@
     "title": "2027 Business Leaders Symposium (BLS)",
     "date": "January 27, 2027",
     "sort_date": "2027-01-27",
-    "time": "8:30 AM - 5:30 PM",
+    "time": "8:00 AM - 5:30 PM",
     "location": "TBD",
     "description": "Stay tuned for more information.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1796688740"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1796781325"
   },
   {
     "chapter": "SMPS Chicago",
@@ -1375,7 +1336,7 @@
     "location": "Miami\u2019s I-395 Signature Bridge Project Site, NE 13th Street (Project Site parking lot)",
     "description": "Miami, FL Connecting the AEC Industry to the Engineering Excellence, Innovative Design, and Construction Expertise Behind Miami\u2019s Next Icon.",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=243&ts=1796736353"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=243&ts=1796760331"
   },
   {
     "chapter": "SMPS Seattle",
