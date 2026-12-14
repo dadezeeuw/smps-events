@@ -1,31 +1,5 @@
 [
   {
-    "chapter": "SMPS Sacramento",
-    "state": "California",
-    "region": "Pacific",
-    "title": "2026 SMPS Sac Chapter Awards - Call For Nominations",
-    "date": "December 11, 2026",
-    "sort_date": "2026-12-11",
-    "time": "11:00 AM to 5:00 PM",
-    "location": "Not Applicable",
-    "description": "SMPS Sacramento is now accepting nominations for our three prestigious annual honors: Marketer of the Year, Rising Star, and Business Developer of the Year",
-    "is_virtual": false,
-    "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=484&ts=1793939637"
-  },
-  {
-    "chapter": "SMPS Central Florida",
-    "state": "Florida",
-    "region": "Southeast",
-    "title": "Mentor/Prot\u00e9g\u00e9 Live Virtual Q&A Session - Dec. 11, 2026",
-    "date": "December 11, 2026",
-    "sort_date": "2026-12-11",
-    "time": "10:00 AM to 10:30 AM",
-    "location": "Virtual",
-    "description": "Curious about the Mentor/Prot\u00e9g\u00e9 Program? Whether you\u2019re looking for guidance, new connections or an opportunity to share what you\u2019ve learned, the SMPS Central Florida Mentor/Prot\u00e9g\u00e9 Program is about growing together.",
-    "is_virtual": true,
-    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=670&ts=1795119896"
-  },
-  {
     "chapter": "SMPS San Francisco",
     "state": "California",
     "region": "Pacific",
@@ -88,7 +62,7 @@
     "location": "Skirball Cultural Center, 2701 N Sepulveda Blvd., Los Angeles, CA 90049",
     "description": "Celebrate 40 years of the Leonardo Awards with SMPS/LA, honoring AEC leaders, marketing excellence, and the year together in style",
     "is_virtual": false,
-    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1796679123"
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1797203168"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -335,7 +309,7 @@
     "location": "Multiple Locations",
     "description": "The SMPS Boston Outreach Committee is collecting coats for Catie\u2019s Closet from December 1st to January 7th!",
     "is_virtual": false,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=216&ts=1796932524"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=216&ts=1797014740"
   },
   {
     "chapter": "SMPS Boston",
@@ -452,7 +426,7 @@
     "location": "WSKY Stadium, 5625 Polaris Ave Suite 100, Las Vegas, NV 89118",
     "description": "Kick-off the New Year with meaningful connections and insightful updates!",
     "is_virtual": false,
-    "detail_url": "https://smpslasvegas.starchapter.com/meetinginfo.php?id=80&ts=1796257300"
+    "detail_url": "https://smpslasvegas.starchapter.com/meetinginfo.php?id=80&ts=1797025589"
   },
   {
     "chapter": "SMPS Philadelphia",
@@ -505,6 +479,19 @@
     "description": "Join us for an engaging discussion about national and local corporate real estate trends and the impact on the corporate real estate industry for the year ahead.",
     "is_virtual": false,
     "detail_url": "https://smpssoutheastmi.starchapter.com/meetinginfo.php?id=297&ts=1795542064"
+  },
+  {
+    "chapter": "SMPS Greater Cincinnati",
+    "state": "Ohio",
+    "region": "Heartland",
+    "title": "Canva Fundamentals Part 1: Workspace Setup, Brand Kits, Static Collateral & Collaboration",
+    "date": "January 13, 2027",
+    "sort_date": "2027-01-13",
+    "time": "12:00 PM to 1:00 PM",
+    "location": "Virtual",
+    "description": "Don\u2019t feel like you\u2019re getting the most out of Canva? Attend one or both sessions of this 2-part webinar series to learn how to best utilize Canva features to create effective, branded graphics, marketing collateral, dynamic video content, and more.",
+    "is_virtual": true,
+    "detail_url": "https://greatercincinnatismps.starchapter.com/meetinginfo.php?id=409&ts=1797018798"
   },
   {
     "chapter": "SMPS Virginia",
@@ -621,7 +608,7 @@
     "location": "SD Tech Center, 9605 Scranton Rd, San Diego, CA 92121",
     "description": "Women\u2019s sports are one of the fastest-growing sectors in athletics, and facility development is racing to keep pace. Join our panelists as they explore how these projects are prioritized, funded, and delivered.",
     "is_virtual": false,
-    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1796680822"
+    "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1797034563"
   },
   {
     "chapter": "SMPS Colorado",
@@ -726,6 +713,19 @@
     "description": "Join us for our March 2027 Study Group Cohort domain review and cram sessions!",
     "is_virtual": true,
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=518&ts=1789193145"
+  },
+  {
+    "chapter": "SMPS Seattle",
+    "state": "Washington",
+    "region": "Pacific",
+    "title": "2027 Annual Kick Off",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "5:30 PM to 7:30 PM",
+    "location": "FSi Engineers, 1001 Alaskan Way, Suite 200, Seattle, WA 98104, https://fsi-engineers.com/seattle-office/",
+    "description": "Kick off the year with your AEC marketing community! Reconnect, meet chapter leaders, explore ways to get involved, and discover how we\u2019re getting \u201cIn Your Corner\u201d through greater collaboration, advocacy, and connection. VIEW ATTENDEES",
+    "is_virtual": false,
+    "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=529&ts=1797012999"
   },
   {
     "chapter": "SMPS Kansas City",
@@ -908,6 +908,19 @@
     "description": "SMPS Charlotte is turning the Queen City into a mountain retreat for our 4th Annual Signature Event and the kickoff to our 2027 Programming Year. Our Partners",
     "is_virtual": false,
     "detail_url": "https://smpscharlotte.starchapter.com/meetinginfo.php?id=429&ts=1796670125"
+  },
+  {
+    "chapter": "SMPS Central Florida",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "Mentor/Protege Program Application",
+    "date": "January 29, 2027",
+    "sort_date": "2027-01-29",
+    "time": "5:00 PM to 5:00 PM",
+    "location": "Virtual",
+    "description": "Great careers grow through great connections!  Applications are officially OPEN for the SMPS Central Florida Mentor-Prot\u00e9g\u00e9 Program!",
+    "is_virtual": true,
+    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=672&ts=1797011903"
   },
   {
     "chapter": "SMPS South Florida",
