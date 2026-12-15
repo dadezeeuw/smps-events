@@ -1,18 +1,5 @@
 [
   {
-    "chapter": "SMPS San Francisco",
-    "state": "California",
-    "region": "Pacific",
-    "title": "Open board meeting",
-    "date": "December 14, 2026",
-    "sort_date": "2026-12-14",
-    "time": "12:30 PM - 2:00 PM",
-    "location": "Virtual",
-    "description": "Free and open to all active members",
-    "is_virtual": true,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=642&ts=1796807382"
-  },
-  {
     "chapter": "SMPS Central Florida",
     "state": "Florida",
     "region": "Southeast",
@@ -62,7 +49,7 @@
     "location": "Skirball Cultural Center, 2701 N Sepulveda Blvd., Los Angeles, CA 90049",
     "description": "Celebrate 40 years of the Leonardo Awards with SMPS/LA, honoring AEC leaders, marketing excellence, and the year together in style",
     "is_virtual": false,
-    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1797203168"
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1797308914"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -192,7 +179,7 @@
     "location": "Symetra Building, Rainier Conference Room, 1st Floor, 777 108th Avenue NE, Bellevue, WA 98004",
     "description": "Join us for SMPS Seattle's second Cozy Craft Night! As we wrap up another year, we invite you for an evening of community, creativity, and holiday celebration. VIEW ATTENDEES",
     "is_virtual": false,
-    "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=528&ts=1794627377"
+    "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=528&ts=1797363123"
   },
   {
     "chapter": "SMPS Philadelphia",
@@ -336,6 +323,19 @@
     "description": "Explore how AI is transforming proposal management while highlighting the essential role of human insight, creativity, and strategic thinking. Discover how proposal managers can leverage AI to enhance responsiveness and quality while actively shaping the",
     "is_virtual": true,
     "detail_url": "https://smpspalmetto.starchapter.com/meetinginfo.php?id=401&ts=1796928025"
+  },
+  {
+    "chapter": "SMPS Sacramento",
+    "state": "California",
+    "region": "Pacific",
+    "title": "2026 SMPS Sac Chapter Awards - Call For Nominations",
+    "date": "January 11, 2027",
+    "sort_date": "2027-01-11",
+    "time": "11:00 AM to 5:00 PM",
+    "location": "Not Applicable",
+    "description": "SMPS Sacramento is now accepting nominations for our three prestigious annual honors: Marketer of the Year, Rising Star, and Business Developer of the Year",
+    "is_virtual": false,
+    "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=484&ts=1797291542"
   },
   {
     "chapter": "SMPS Alaska",
@@ -494,6 +494,19 @@
     "detail_url": "https://greatercincinnatismps.starchapter.com/meetinginfo.php?id=409&ts=1797018798"
   },
   {
+    "chapter": "SMPS Utah",
+    "state": "Utah",
+    "region": "Southwest",
+    "title": "What Lasts, What Changes, What's Next? Three SMPS Fellows on AEC Marketing, Business Development & Leadership",
+    "date": "January 13, 2027",
+    "sort_date": "2027-01-13",
+    "time": "8:15 AM to 10:00 AM",
+    "location": "Architectural Nexus, 2505 E Parleys Way, Salt Lake City, UT 84109, https://www.archnexus.com/",
+    "description": "SMPS Utah Education Event",
+    "is_virtual": false,
+    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=478&ts=1797274378"
+  },
+  {
     "chapter": "SMPS Virginia",
     "state": "Virginia",
     "region": "Southeast",
@@ -543,7 +556,7 @@
     "location": "Virtual Meeting - Online",
     "description": "No lectures, just real conversations!",
     "is_virtual": true,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=238&ts=1796924685"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=238&ts=1797340600"
   },
   {
     "chapter": "SMPS Central Pennsylvania",
@@ -554,22 +567,22 @@
     "sort_date": "2027-01-15",
     "time": "12:00 AM to 11:59 PM",
     "location": "Join at the Link Below",
-    "description": "Join SMPS Central PA by January 15 for exclusive new member perks, two free event registrations, and a chance to win your $449 membership for FREE!            Convert to PDF",
+    "description": "Join SMPS Central PA by January 15 for exclusive new member perks, two free event registrations, and a chance to win your $449 membership for FREE!",
     "is_virtual": false,
-    "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=439&ts=1793637133"
+    "detail_url": "https://smpscentralpa.starchapter.com/meetinginfo.php?id=439&ts=1797258620"
   },
   {
     "chapter": "SMPS Alaska",
     "state": "Alaska",
     "region": "Pacific",
-    "title": "Alaska LNG Project Update and What It Means for Alaska\u2019s A/E/C Industry",
+    "title": "January Luncheon: Alaska LNG Project Update and What It Means for Alaska\u2019s A/E/C Industry",
     "date": "January 19, 2027",
     "sort_date": "2027-01-19",
     "time": "11:30 AM AKST to 1:00 PM AKST",
     "location": "The Dena\u2019ina Center, 600 W. Seventh Avenue, Anchorage, AK 99501",
     "description": "Join us for an industry update on the Alaska LNG program",
     "is_virtual": false,
-    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1796882453"
+    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1797313568"
   },
   {
     "chapter": "SMPS Upstate New York",
@@ -647,7 +660,7 @@
     "location": "Urban Lodge Brewing Co., 47 Purnell Pl, Manchester, CT 06040",
     "description": "A strategic approach to repurposing content across platforms, campaigns, and client conversations.",
     "is_virtual": false,
-    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=300&ts=1796310683"
+    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=300&ts=1797347573"
   },
   {
     "chapter": "SMPS Tampa Bay",
@@ -884,6 +897,19 @@
     "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=325&ts=1796337884"
   },
   {
+    "chapter": "SMPS Washington, DC",
+    "state": "District of Columbia, Maryland, Virginia",
+    "region": "Northeast",
+    "title": "2027 Mentorship Program",
+    "date": "January 28, 2027",
+    "sort_date": "2027-01-28",
+    "time": "12:00 PM to 1:00 PM",
+    "location": "Teams meeting. Link to be sent prior to event.",
+    "description": "Grow your career, sharpen your skills, and build lasting relationships through the 2027 SMPS DC Mentorship Program, a free, year-long program pairing early-career marketers and business developers with established industry professionals. Applications due",
+    "is_virtual": false,
+    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=178&ts=1797351652"
+  },
+  {
     "chapter": "SMPS Twin Cities",
     "state": "Minnesota",
     "region": "Heartland",
@@ -908,6 +934,19 @@
     "description": "SMPS Charlotte is turning the Queen City into a mountain retreat for our 4th Annual Signature Event and the kickoff to our 2027 Programming Year. Our Partners",
     "is_virtual": false,
     "detail_url": "https://smpscharlotte.starchapter.com/meetinginfo.php?id=429&ts=1796670125"
+  },
+  {
+    "chapter": "SMPS Oregon",
+    "state": "Oregon",
+    "region": "Pacific",
+    "title": "2027 SMPS Grow",
+    "date": "January 28, 2027",
+    "sort_date": "2027-01-28",
+    "time": "4:30 PM to 6:30 PM",
+    "location": "R&H Construction, 2019 NW Wilson St., Portland, OR 97209",
+    "description": "Join us at GROW, SMPS Oregon's annual kickoff event, to connect with fellow members, meet our new chapter leadership and discover opportunities to get involved and make the most of your membership in the year ahead.",
+    "is_virtual": false,
+    "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=226&ts=1797277286"
   },
   {
     "chapter": "SMPS Central Florida",
@@ -1219,7 +1258,7 @@
     "location": "TPepin's Hospitability Centre, 4121 N 50th St, Tampa, FL 33610",
     "description": "Sponsor the 2027 Transportation Event!",
     "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=572&ts=1796830520"
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=572&ts=1797343411"
   },
   {
     "chapter": "SMPS Orange County",
