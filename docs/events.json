@@ -1,44 +1,5 @@
 [
   {
-    "chapter": "SMPS Central Florida",
-    "state": "Florida",
-    "region": "Southeast",
-    "title": "Mentor/Prot\u00e9g\u00e9 Live Virtual Q&A Session - Dec. 15, 2026",
-    "date": "December 15, 2026",
-    "sort_date": "2026-12-15",
-    "time": "2:00 PM to 2:30 PM",
-    "location": "Virtual",
-    "description": "Curious about the Mentor/Prot\u00e9g\u00e9 Program? Whether you\u2019re looking for guidance, new connections or an opportunity to share what you\u2019ve learned, the SMPS Central Florida Mentor/Prot\u00e9g\u00e9 Program is about growing together.",
-    "is_virtual": true,
-    "detail_url": "https://smpscentralflorida.starchapter.com/meetinginfo.php?id=671&ts=1795119950"
-  },
-  {
-    "chapter": "SMPS Twin Cities",
-    "state": "Minnesota",
-    "region": "Heartland",
-    "title": "Hall & Notes",
-    "date": "December 15, 2026",
-    "sort_date": "2026-12-15",
-    "time": "8:30 AM to 10:00 AM",
-    "location": "Weis Builders, 2 Meridian Crossings (1st Floor Board Room), Minneapolis, MN 55423, https://www.weisbuilders.com/",
-    "description": "Join SMPS-TC for coffee and conversation at Weis Builders in Minneapolis!",
-    "is_virtual": false,
-    "detail_url": "https://smpstc.starchapter.com/meetinginfo.php?id=272&ts=1796660414"
-  },
-  {
-    "chapter": "SMPS Wisconsin",
-    "state": "Wisconsin",
-    "region": "Heartland",
-    "title": "The Toilet Paper Theory: How Small Details Shape the Client Experience",
-    "date": "December 15, 2026",
-    "sort_date": "2026-12-15",
-    "time": "12:00 PM CST to 1:00 PM CST",
-    "location": "Virtual Program",
-    "description": "Learn how marketers can help bridge the gap between brand promise and client reality by identifying and improving the moments that matter most.",
-    "is_virtual": true,
-    "detail_url": "https://smpswisconsin.starchapter.com/meetinginfo.php?id=205&ts=1796053968"
-  },
-  {
     "chapter": "SMPS Los Angeles",
     "state": "California",
     "region": "Pacific",
@@ -49,7 +10,7 @@
     "location": "Skirball Cultural Center, 2701 N Sepulveda Blvd., Los Angeles, CA 90049",
     "description": "Celebrate 40 years of the Leonardo Awards with SMPS/LA, honoring AEC leaders, marketing excellence, and the year together in style",
     "is_virtual": false,
-    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1797308914"
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=176&ts=1797398821"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -335,7 +296,7 @@
     "location": "Not Applicable",
     "description": "SMPS Sacramento is now accepting nominations for our three prestigious annual honors: Marketer of the Year, Rising Star, and Business Developer of the Year",
     "is_virtual": false,
-    "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=484&ts=1797291542"
+    "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=484&ts=1797392656"
   },
   {
     "chapter": "SMPS Alaska",
@@ -449,10 +410,10 @@
     "date": "January 13, 2027",
     "sort_date": "2027-01-13",
     "time": "8:00 AM HST to 9:00 AM HST",
-    "location": "Island Brew Coffeehouse @ Anaha Ward Village",
+    "location": "Island Brew Coffeehouse @ Anaha Ward Village, 1108 Auahi Street (located along Kamakee Street, across from Whole Foods)",
     "description": "Let\u2019s Celebrate the New Year and AEC Growth Professionals Day!",
     "is_virtual": false,
-    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=284&ts=1796867926"
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=284&ts=1797384159"
   },
   {
     "chapter": "SMPS Boston",
@@ -510,6 +471,19 @@
     "chapter": "SMPS Virginia",
     "state": "Virginia",
     "region": "Southeast",
+    "title": "Marketing, Rebuilt: A Blueprint for the Future-Ready Team",
+    "date": "January 13, 2027",
+    "sort_date": "2027-01-13",
+    "time": "3:00 PM EST to 4:30 PM EST",
+    "location": "Timmons Group, 7053 Celebration Park Ave, Suite 300, Richmond, VA 23225",
+    "description": "Join us for our first monthly AEC Exchange signature in-person education program of 2027!",
+    "is_virtual": false,
+    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=248&ts=1784910255"
+  },
+  {
+    "chapter": "SMPS Virginia",
+    "state": "Virginia",
+    "region": "Southeast",
     "title": "Cheers to 2027: SMPS Virginia Member Social",
     "date": "January 13, 2027",
     "sort_date": "2027-01-13",
@@ -517,7 +491,7 @@
     "location": "Drive Shack Richmond, 1647 Four Rings Drive, Richmond, VA 23233, Kick off 2027 with SMPS Virginia at Drive Shack for an evening of golf, networking, and giving back to our community., 1785 Kitimal Drive, Virginia Beach, VA 23454",
     "description": "Follow Us Contact Us Get in Touch Sponsors Join Mailing List E-blasts include important announcements, upcoming events, and member/sponsor highlights. Get the latest news \u00a9 2026 SMPS Virginia All rights reserved. Terms of Use Privacy Policy Admin",
     "is_virtual": false,
-    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=248&ts=1784910255"
+    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=262&ts=1797373734"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -543,7 +517,20 @@
     "location": "OTTO Pizza - Portsmouth, 110 Brewery Lane, Portsmouth, NH 03801",
     "description": "Join us for a festive evening as we celebrate the holidays and toast to the year ahead!",
     "is_virtual": false,
-    "detail_url": "https://smpsnne.starchapter.com/meetinginfo.php?id=166&ts=1793653132"
+    "detail_url": "https://smpsnne.starchapter.com/meetinginfo.php?id=166&ts=1797360753"
+  },
+  {
+    "chapter": "SMPS Maryland",
+    "state": "Maryland",
+    "region": "Northeast",
+    "title": "Networking in the New Year",
+    "date": "January 14, 2027",
+    "sort_date": "2027-01-14",
+    "time": "5:00 PM to 7:00 PM",
+    "location": "Pratt Street Ale House, 206 W Pratt Street, Baltimore, MD 21201",
+    "description": "Join SMPS Maryland for Networking in the New Year, an evening designed to bring together marketing, business development, and A/E/C professionals from across the region.",
+    "is_virtual": false,
+    "detail_url": "https://smpsmaryland.starchapter.com/meetinginfo.php?id=114&ts=1797369956"
   },
   {
     "chapter": "SMPS South Florida",
@@ -608,7 +595,7 @@
     "location": "The Cannery Place, 1601 Alhambra Blvd. Suite 200, Sacramento , CA 95816, https://www.canneryplaceevents.com/about",
     "description": "Join SMPS Sacramento as we welcome the New Year and kick off the 2027 board term! Thank you to our industry partners for your support:",
     "is_virtual": false,
-    "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=485&ts=1796864088"
+    "detail_url": "https://smpssac.starchapter.com/meetinginfo.php?id=485&ts=1797392344"
   },
   {
     "chapter": "SMPS San Diego",
@@ -780,6 +767,19 @@
     "detail_url": "https://smpsoc.starchapter.com/meetinginfo.php?id=190&ts=1796095601"
   },
   {
+    "chapter": "SMPS South Florida",
+    "state": "Florida",
+    "region": "Southeast",
+    "title": "South Florida Transportation Summit: The Road Ahead",
+    "date": "January 26, 2027",
+    "sort_date": "2027-01-26",
+    "time": "10:00 AM to 2:00 PM",
+    "location": "DoubleTree By Hilton Deerfield, 100 Fairway Drive, Deerfield Beach, FL 33441, The Road Ahead: Straight Talk on South Florida\u2019s Transportation Future",
+    "description": "",
+    "is_virtual": false,
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1797426429"
+  },
+  {
     "chapter": "SMPS Tampa Bay",
     "state": "Florida",
     "region": "Southeast",
@@ -803,7 +803,20 @@
     "location": "TBD",
     "description": "Stay tuned for more information.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1796867938"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1797373239"
+  },
+  {
+    "chapter": "SMPS Hawaii",
+    "state": "Hawaii",
+    "region": "Pacific",
+    "title": "Planting Your Brand: New Year, New You - The Brand Audit",
+    "date": "January 27, 2027",
+    "sort_date": "2027-01-27",
+    "time": "11:30 AM HST to 1:00 PM HST",
+    "location": "Coffman Engineers, 745 Fort Street, Suite 400, Topa Financial Tower, Honolulu, HI 96813",
+    "description": "Elevate your market position, and identify opportunities to strengthen your brand identity and messaging.",
+    "is_virtual": false,
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=285&ts=1797384225"
   },
   {
     "chapter": "SMPS Chicago",
@@ -817,6 +830,19 @@
     "description": "Start the Year on a High Note - With Great Company and Even Better Connections. Platinum Sponsors Gold Sponsors Silver Sponsors",
     "is_virtual": false,
     "detail_url": "https://smpschi.starchapter.com/meetinginfo.php?id=271&ts=1796699283"
+  },
+  {
+    "chapter": "SMPS New York",
+    "state": "New York",
+    "region": "Northeast",
+    "title": "SMPS-NY Coffee and Conversations: January 2026",
+    "date": "January 27, 2027",
+    "sort_date": "2027-01-27",
+    "time": "9:30 AM to 10:30 AM",
+    "location": "Virtual",
+    "description": "Join us for SMPS Coffee & Conversations! Whether you're a new member looking to get the most out of your membership or a longtime member interested in becoming more involved, this is a great opportunity to connect, learn, and ask questions. We'll highligh",
+    "is_virtual": true,
+    "detail_url": "https://smpsny.starchapter.com/meetinginfo.php?id=183&ts=1797372912"
   },
   {
     "chapter": "SMPS Greater Cincinnati",
@@ -905,9 +931,9 @@
     "sort_date": "2027-01-28",
     "time": "12:00 PM to 1:00 PM",
     "location": "Teams meeting. Link to be sent prior to event.",
-    "description": "Grow your career, sharpen your skills, and build lasting relationships through the 2027 SMPS DC Mentorship Program, a free, year-long program pairing early-career marketers and business developers with established industry professionals. Applications due",
+    "description": "Grow your career, sharpen your skills, and build lasting relationships through the 2027 SMPS DC Mentorship Program, pairing early-career marketers and business developers with established industry professionals. Applications due 01/20!",
     "is_virtual": false,
-    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=178&ts=1797351652"
+    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=178&ts=1797352408"
   },
   {
     "chapter": "SMPS Twin Cities",
@@ -1220,6 +1246,19 @@
     "description": "Join us for our March 2027 Study Group Cohort domain review and cram sessions!",
     "is_virtual": true,
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=520&ts=1789193390"
+  },
+  {
+    "chapter": "SMPS Hawaii",
+    "state": "Hawaii",
+    "region": "Pacific",
+    "title": "Cultivating Authentic Connections: Networking in a Relationship-Driven Industry",
+    "date": "February 24, 2027",
+    "sort_date": "2027-02-24",
+    "time": "11:30 AM HST to 1:00 PM HST",
+    "location": "The Pacific Club, Card Room, 1451 Queen Emma Street, Honolulu, HI 96813",
+    "description": "earn how to network naturally, spark meaningful conversations, and build lasting professional relationships through genuine connections and intentional follow-up.",
+    "is_virtual": false,
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=286&ts=1797384210"
   },
   {
     "chapter": "SMPS Houston",
