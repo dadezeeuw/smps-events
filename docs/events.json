@@ -1,70 +1,5 @@
 [
   {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "The Proposal Glow Up: Strategies for Last Minute Wins",
-    "date": "December 17, 2026",
-    "sort_date": "2026-12-17",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: SOCO \u2013 Virtual",
-    "is_virtual": true,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=833&Itemid=115&year=2026&month=12&day=17&title=the-proposal-glow-up-strategies-for-last-minute-wins&uid=4b15e41693d5e71c626c2ebc01915752"
-  },
-  {
-    "chapter": "SMPS St. Louis",
-    "state": "Missouri",
-    "region": "Missouri Valley",
-    "title": "Coffee Connections - December 2026 (MO)",
-    "date": "December 17, 2026",
-    "sort_date": "2026-12-17",
-    "time": "8:30 AM CST to 9:30 AM CST",
-    "location": "Coma Coffee, 1034 S Brentwood Blvd Suite 101, Richmond Heights, MO 63117",
-    "description": "Join us over coffee for a conversation",
-    "is_virtual": false,
-    "detail_url": "https://smpsstlouis.starchapter.com/meetinginfo.php?id=292&ts=1795644355"
-  },
-  {
-    "chapter": "SMPS St. Louis",
-    "state": "Missouri",
-    "region": "Missouri Valley",
-    "title": "Merry Marketing Mixer",
-    "date": "December 17, 2026",
-    "sort_date": "2026-12-17",
-    "time": "4:00 PM CST to 7:00 PM CST",
-    "location": "TOKY, 3141 Locust St,, St. Louis, MO 63103, Celebrate the season with a festive gathering of the St. Louis marketing community!, Photos are frequently taken at our chapter events. The SMPS St. Louis Chapter has the right to use photos from our events for any purpose, including but not limited to use in publications, on social media, in the newsletter, promotional materials, or on our website.",
-    "description": "Policies Substitution Policy Any substitution to a Member exclusive event will be charged a $100 fee. Walk-in Policy To ensure we can comfortably accommodate all attendees, anyone who registers after the deadline will be charged an additional $10 walk-in fee. Cancellation/Refund Policy Cancellations made 48-hours/2 days prior to the event will be fully refunded. Due to our commitment with the meeting facility for food and beverage quantities, all other cancellations or no-shows will be invoiced for the full cost of the event. In the event the registrant is unable to attend, another individual from their firm can attend and the attendee will be expected to pay-at-the-door any applicable cost difference (ie: member vs non-member). Photography Disclaimer",
-    "is_virtual": false,
-    "detail_url": "https://smpsstlouis.starchapter.com/meetinginfo.php?id=297&ts=1796925980"
-  },
-  {
-    "chapter": "SMPS Utah",
-    "state": "Utah",
-    "region": "Southwest",
-    "title": "Senior Marketers: Leading Through Change",
-    "date": "December 17, 2026",
-    "sort_date": "2026-12-17",
-    "time": "8:00 AM to 9:30 AM",
-    "location": "Urban Sailor Coffee (Sugarhouse Location), 1327 E 2100 S Suite 102, Salt Lake City, UT 84105, https://urbansailorcoffee.com/",
-    "description": "Change is inevitable, but progress requires intentional leadership. Join fellow senior marketers to explore how to turn uncertainty, disruption, and resistance into opportunities for growth and lasting impact.",
-    "is_virtual": false,
-    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=477&ts=1796174104"
-  },
-  {
-    "chapter": "SMPS Seattle",
-    "state": "Washington",
-    "region": "Pacific",
-    "title": "Cozy Craft Night",
-    "date": "December 17, 2026",
-    "sort_date": "2026-12-17",
-    "time": "4:30 PM to 6:30 PM",
-    "location": "Symetra Building, Rainier Conference Room, 1st Floor, 777 108th Avenue NE, Bellevue, WA 98004",
-    "description": "Join us for SMPS Seattle's second Cozy Craft Night! As we wrap up another year, we invite you for an evening of community, creativity, and holiday celebration.",
-    "is_virtual": false,
-    "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=528&ts=1797363123"
-  },
-  {
     "chapter": "SMPS Philadelphia",
     "state": "Pennsylvania",
     "region": "Northeast",
@@ -257,7 +192,7 @@
     "location": "Zoom meeting. Link to be sent prior to event.",
     "description": "This virtual panel explores how firms can turn a pivotal project win into lasting brand visibility and stronger market positioning through early storytelling, strategic content capture, and collaboration between marketing and technical teams. This session",
     "is_virtual": true,
-    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=177&ts=1796406405"
+    "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=177&ts=1797558882"
   },
   {
     "chapter": "SMPS Indiana",
@@ -296,7 +231,7 @@
     "location": "Zoom",
     "description": "Are you new to SMPS Boston or looking to become a member? Join us for an informational session on SMPS Boston\u2019s purpose, what we offer, and how to capitalize on your membership.",
     "is_virtual": true,
-    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=215&ts=1796753300"
+    "detail_url": "https://smpsboston.starchapter.com/meetinginfo.php?id=215&ts=1797600391"
   },
   {
     "chapter": "SMPS Las Vegas",
@@ -439,7 +374,7 @@
     "location": "East Rock Brewing Company, 285 Nicoll Street, New Haven, CT 06511, Join SMPS CT for our first Cocktails & Conversations of 2027 at East Rock Brewing Company!",
     "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=302&ts=1796842464"
+    "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=302&ts=1797530112"
   },
   {
     "chapter": "SMPS Northern New England",
@@ -478,7 +413,7 @@
     "location": "Virtual Meeting - Online",
     "description": "No lectures, just real conversations!",
     "is_virtual": true,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=238&ts=1797340600"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=238&ts=1797542002"
   },
   {
     "chapter": "SMPS Central Pennsylvania",
@@ -505,6 +440,19 @@
     "description": "Join us for an industry update on the Alaska LNG program",
     "is_virtual": false,
     "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1797313568"
+  },
+  {
+    "chapter": "SMPS Arizona",
+    "state": "Arizona",
+    "region": "Southwest",
+    "title": "Movers + Shakers: Board Goals & Good Boards",
+    "date": "January 19, 2027",
+    "sort_date": "2027-01-19",
+    "time": "5:30 PM to 7:00 PM",
+    "location": "ACEC Office, 3550 N Central Ave, Ste 1140, Phoenix, AZ 85013",
+    "description": "Join SMPS Arizona Movers + Shakers for an evening of creativity, connection and good food! Bring your favorite snack, cheese, fruit or other charcuterie-worthy treat to contribute to one epic community board. Then, get creative and put together your own v",
+    "is_virtual": false,
+    "detail_url": "https://smpsarizona.starchapter.com/meetinginfo.php?id=300&ts=1797554828"
   },
   {
     "chapter": "SMPS Upstate New York",
@@ -596,6 +544,19 @@
     "description": "Join us for hot chocolate and meet the 2027 SMPS Tampa Bay Board!",
     "is_virtual": false,
     "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=573&ts=1796760878"
+  },
+  {
+    "chapter": "SMPS Oregon",
+    "state": "Oregon",
+    "region": "Pacific",
+    "title": "AEC.AI Recap",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "12:00 PM to 1:00 PM",
+    "location": "Virtual",
+    "description": "Get the key takeaways from the AEC.AI conference from SMPS Oregon members who were there, all in a lunch hour.",
+    "is_virtual": true,
+    "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=227&ts=1797537216"
   },
   {
     "chapter": "SMPS Philadelphia",
@@ -712,7 +673,7 @@
     "location": "DoubleTree By Hilton Deerfield, 100 Fairway Drive, Deerfield Beach, FL 33441, The Road Ahead: Straight Talk on South Florida\u2019s Transportation Future",
     "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1797447057"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1797540326"
   },
   {
     "chapter": "SMPS Tampa Bay",
@@ -855,7 +816,7 @@
     "location": "The Shop Club, 9100 John W. Carpenter Fwy, Dallas, TX 75247",
     "description": "Join SMPS North Texas and CMAA North Texas for a special transportation-focused event bringing together industry and public-sector leaders to explore the future of mobility across North Texas",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=325&ts=1797442271"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=325&ts=1797534941"
   },
   {
     "chapter": "SMPS Arizona",
@@ -946,7 +907,7 @@
     "location": "Virtual Meeting - Online",
     "description": "Strengthen Your Presence",
     "is_virtual": true,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=244&ts=1796927124"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=244&ts=1797523310"
   },
   {
     "chapter": "SMPS Austin",
@@ -1040,6 +1001,19 @@
     "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=162&ts=1797482842"
   },
   {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Save the Date: NOCO + AGC Hockey Game",
+    "date": "February 05, 2027",
+    "sort_date": "2027-02-05",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: NOCO",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=830&Itemid=115&year=2027&month=02&day=05&title=save-the-date-noco--agc-hockey-game&uid=aefac887407bbdcb08e548a0fae268aa"
+  },
+  {
     "chapter": "SMPS Washington, DC",
     "state": "District of Columbia, Maryland, Virginia",
     "region": "Northeast",
@@ -1092,6 +1066,19 @@
     "detail_url": "https://smpsct.starchapter.com/meetinginfo.php?id=299&ts=1793032568"
   },
   {
+    "chapter": "SMPS Upstate New York",
+    "state": "New York",
+    "region": "Northeast",
+    "title": "Getting the Most Out of IFBP: How to Guide Your Technical Teams During Strategy Discussions",
+    "date": "February 10, 2027",
+    "sort_date": "2027-02-10",
+    "time": "12:00 PM to 1:00 PM",
+    "location": "Webinar",
+    "description": "How to Lead Discussions with Technical Teams",
+    "is_virtual": true,
+    "detail_url": "https://smpsupstateny.starchapter.com/meetinginfo.php?id=272&ts=1797527853"
+  },
+  {
     "chapter": "SMPS Oklahoma",
     "state": "Oklahoma",
     "region": "Southern",
@@ -1141,7 +1128,7 @@
     "location": "Virtual Meeting - Online",
     "description": "Strengthen Your Presence",
     "is_virtual": true,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=239&ts=1797433318"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=239&ts=1797523436"
   },
   {
     "chapter": "SMPS Southeast Michigan",
@@ -1217,9 +1204,9 @@
     "sort_date": "2027-02-24",
     "time": "11:30 AM HST to 1:00 PM HST",
     "location": "The Pacific Club, Card Room, 1451 Queen Emma Street, Honolulu, HI 96813",
-    "description": "earn how to network naturally, spark meaningful conversations, and build lasting professional relationships through genuine connections and intentional follow-up.",
+    "description": "Earn how to network naturally, spark meaningful conversations, and build lasting professional relationships through genuine connections and intentional follow-up.",
     "is_virtual": false,
-    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=286&ts=1797384210"
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=286&ts=1797556243"
   },
   {
     "chapter": "SMPS Houston",
@@ -1323,7 +1310,7 @@
     "location": "DoubleTree By Hilton Deerfield, 100 Fairway Drive, Deerfield Beach, FL 33441",
     "description": "Save the Date: Details to follow",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=248&ts=1797446306"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=248&ts=1797529026"
   },
   {
     "chapter": "SMPS Pittsburgh",
@@ -1453,7 +1440,7 @@
     "location": "TBD",
     "description": "Join seasoned marketers Melanie Meeks and Allie Horne on a rock-and-roll themed journey to improve your proposal writing skills.",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=331&ts=1797480588"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=331&ts=1797526793"
   },
   {
     "chapter": "SMPS Austin",
@@ -1493,6 +1480,32 @@
     "description": "Join us for the June Market Luncheon!",
     "is_virtual": false,
     "detail_url": "https://sanantoniosmps.starchapter.com/meetinginfo.php?id=277&ts=1796403577"
+  },
+  {
+    "chapter": "SMPS North Texas",
+    "state": "Texas",
+    "region": "Southern",
+    "title": "Scope Creep, Fire Drills & Other Things Nobody Teaches You Before You're in Charge",
+    "date": "June 10, 2027",
+    "sort_date": "2027-06-10",
+    "time": "11:00 AM to 12:30 PM",
+    "location": "TBD",
+    "description": "Most of us get promoted because we're great at our jobs, and then we meet the monsters no one warned us about: the \"quick favor\" that doubles our workload, the RFP that lands with three days' notice and the stakeholder who goes silent until the night befo",
+    "is_virtual": false,
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=332&ts=1797527158"
+  },
+  {
+    "chapter": "SMPS Arizona",
+    "state": "Arizona",
+    "region": "Southwest",
+    "title": "Better Together? The Real Strategy Behind Teaming to Win",
+    "date": "July 21, 2027",
+    "sort_date": "2027-07-21",
+    "time": "11:03 AM to 1:00 PM",
+    "location": "HUB Restaurant, 266 E Congress, Tucson, AZ 85705",
+    "description": "Winning pursuits start with the right strategy and the right partners. Join SMPS Arizona and BILD for a candid panel discussion exploring how firms evaluate potential partners, select subconsultants, and build strategic teams that strengthen their competi",
+    "is_virtual": false,
+    "detail_url": "https://smpsarizona.starchapter.com/meetinginfo.php?id=299&ts=1797554139"
   },
   {
     "chapter": "SMPS San Antonio",
