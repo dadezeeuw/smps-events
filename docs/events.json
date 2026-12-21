@@ -169,19 +169,6 @@
     "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=160&ts=1795564176"
   },
   {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "Behind the MEA Win",
-    "date": "January 12, 2027",
-    "sort_date": "2027-01-12",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Education \u2013 Virtual",
-    "is_virtual": true,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=828&Itemid=115&year=2027&month=01&day=12&title=behind-the-mea-win&uid=78b41e8e356a27efd5b0a120e4b8e32e"
-  },
-  {
     "chapter": "SMPS Washington, DC",
     "state": "District of Columbia, Maryland, Virginia",
     "region": "Northeast",
@@ -258,6 +245,19 @@
     "description": "What if your timesheet practically completed itself? Meet Timely, an automated time-tracking tool that makes tracking your time easier. Join us for a practical introduction to the platform, including project setup, timesheet reviews, and reporting.",
     "is_virtual": true,
     "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=280&ts=1796242930"
+  },
+  {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Behind the MEA Win",
+    "date": "January 12, 2027",
+    "sort_date": "2027-01-12",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Education \u2013 Virtual",
+    "is_virtual": true,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=828&Itemid=115&year=2027&month=01&day=12&title=behind-the-mea-win&uid=78b41e8e356a27efd5b0a120e4b8e32e"
   },
   {
     "chapter": "SMPS Hawaii",
@@ -494,32 +494,6 @@
     "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1797034563"
   },
   {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "Get to Know SMPS Breakfast",
-    "date": "January 20, 2027",
-    "sort_date": "2027-01-20",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Membership",
-    "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=827&Itemid=115&year=2027&month=01&day=20&title=get-to-know-smps-breakfast&uid=c9e19d57e5f74e088f05d94d9b940769"
-  },
-  {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "HCC + SMPS The Design-Build Advantage",
-    "date": "January 20, 2027",
-    "sort_date": "2027-01-20",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Community Outreach",
-    "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=840&Itemid=115&year=2027&month=01&day=20&title=hcc--smps-the-design-build-advantage&uid=63fe8fc7bc77fbde2d5d1522b24add20"
-  },
-  {
     "chapter": "SMPS Connecticut",
     "state": "Connecticut",
     "region": "Northeast",
@@ -622,6 +596,32 @@
     "description": "Kick off the year with your AEC marketing community! Reconnect, meet chapter leaders, explore ways to get involved, and discover how we\u2019re getting \u201cIn Your Corner\u201d through greater collaboration, advocacy, and connection. VIEW ATTENDEES",
     "is_virtual": false,
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=529&ts=1797012999"
+  },
+  {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Get to Know SMPS Breakfast",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Membership",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=827&Itemid=115&year=2027&month=01&day=20&title=get-to-know-smps-breakfast&uid=c9e19d57e5f74e088f05d94d9b940769"
+  },
+  {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "HCC + SMPS The Design-Build Advantage",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Community Outreach",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=840&Itemid=115&year=2027&month=01&day=20&title=hcc--smps-the-design-build-advantage&uid=63fe8fc7bc77fbde2d5d1522b24add20"
   },
   {
     "chapter": "SMPS Kansas City",
@@ -936,19 +936,6 @@
     "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=148&ts=1796053349"
   },
   {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "Save the Date: Healthcare Industry Panel",
-    "date": "February 03, 2027",
-    "sort_date": "2027-02-03",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Programs",
-    "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=839&Itemid=115&year=2027&month=02&day=03&title=save-the-date-healthcare-industry-panel&uid=4fd18f6eb0363f8f369993b9f5aff59c"
-  },
-  {
     "chapter": "SMPS Connecticut",
     "state": "Connecticut",
     "region": "Northeast",
@@ -986,6 +973,19 @@
     "description": "Join us for our March 2027 Study Group Cohort domain review and cram sessions!",
     "is_virtual": true,
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=519&ts=1789193279"
+  },
+  {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Save the Date: Healthcare Industry Panel",
+    "date": "February 03, 2027",
+    "sort_date": "2027-02-03",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Programs",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=839&Itemid=115&year=2027&month=02&day=03&title=save-the-date-healthcare-industry-panel&uid=4fd18f6eb0363f8f369993b9f5aff59c"
   },
   {
     "chapter": "SMPS Alaska",
