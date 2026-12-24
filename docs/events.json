@@ -1,44 +1,5 @@
 [
   {
-    "chapter": "SMPS Philadelphia",
-    "state": "Pennsylvania",
-    "region": "Northeast",
-    "title": "Chapter Awards Nominations Due",
-    "date": "December 18, 2026",
-    "sort_date": "2026-12-18",
-    "time": "12:00 PM EST to 12:00 PM EST",
-    "location": "Complete Nominations at the Link Below!",
-    "description": "Nominations for our 2026 Chapter Awards are due at Noon on December 18th! Know a member whose contributions deserve recognition? Submit a nomination and help us celebrate their work.",
-    "is_virtual": false,
-    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=287&ts=1796304351"
-  },
-  {
-    "chapter": "SMPS Tampa Bay",
-    "state": "Florida",
-    "region": "Southeast",
-    "title": "2027 Transportation Event - Connecting Tomorrow: Ideas and Innovation - Call for Presentations",
-    "date": "December 21, 2026",
-    "sort_date": "2026-12-21",
-    "time": "11:59 PM to 11:59 PM",
-    "location": "Call for Presentations",
-    "description": "Submit your Presentation idea to be a featured speaker!",
-    "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=570&ts=1796401669"
-  },
-  {
-    "chapter": "SMPS New York",
-    "state": "New York",
-    "region": "Northeast",
-    "title": "SMPS-NY 2026 End-of-Year Town Hall",
-    "date": "December 22, 2026",
-    "sort_date": "2026-12-22",
-    "time": "12:00 PM to 1:00 PM",
-    "location": "Virtual",
-    "description": "Join incoming SMPS-NY President Taylor Arias for our 2026 End-of-Year Town Hall. Meet the incoming Board and Committee Chairs, learn about the chapter\u2019s new leadership structure, and discover what\u2019s ahead for SMPS-NY in 2027.",
-    "is_virtual": true,
-    "detail_url": "https://smpsny.starchapter.com/meetinginfo.php?id=182&ts=1796418266"
-  },
-  {
     "chapter": "SMPS Nebraska",
     "state": "Nebraska",
     "region": "Missouri Valley",
@@ -169,6 +130,19 @@
     "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=160&ts=1795564176"
   },
   {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Behind the MEA Win",
+    "date": "January 12, 2027",
+    "sort_date": "2027-01-12",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Education \u2013 Virtual",
+    "is_virtual": true,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=828&Itemid=115&year=2027&month=01&day=12&title=behind-the-mea-win&uid=78b41e8e356a27efd5b0a120e4b8e32e"
+  },
+  {
     "chapter": "SMPS Washington, DC",
     "state": "District of Columbia, Maryland, Virginia",
     "region": "Northeast",
@@ -231,7 +205,7 @@
     "location": "WSKY Stadium, 5625 Polaris Ave Suite 100, Las Vegas, NV 89118",
     "description": "Kick-off the New Year with meaningful connections and insightful updates!",
     "is_virtual": false,
-    "detail_url": "https://smpslasvegas.starchapter.com/meetinginfo.php?id=80&ts=1797025589"
+    "detail_url": "https://smpslasvegas.starchapter.com/meetinginfo.php?id=80&ts=1797845843"
   },
   {
     "chapter": "SMPS Philadelphia",
@@ -245,19 +219,6 @@
     "description": "What if your timesheet practically completed itself? Meet Timely, an automated time-tracking tool that makes tracking your time easier. Join us for a practical introduction to the platform, including project setup, timesheet reviews, and reporting.",
     "is_virtual": true,
     "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=280&ts=1796242930"
-  },
-  {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "Behind the MEA Win",
-    "date": "January 12, 2027",
-    "sort_date": "2027-01-12",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Education \u2013 Virtual",
-    "is_virtual": true,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=828&Itemid=115&year=2027&month=01&day=12&title=behind-the-mea-win&uid=78b41e8e356a27efd5b0a120e4b8e32e"
   },
   {
     "chapter": "SMPS Hawaii",
@@ -494,6 +455,32 @@
     "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=147&ts=1797034563"
   },
   {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Get to Know SMPS Breakfast",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Membership",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=827&Itemid=115&year=2027&month=01&day=20&title=get-to-know-smps-breakfast&uid=c9e19d57e5f74e088f05d94d9b940769"
+  },
+  {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "HCC + SMPS The Design-Build Advantage",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Community Outreach",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=840&Itemid=115&year=2027&month=01&day=20&title=hcc--smps-the-design-build-advantage&uid=63fe8fc7bc77fbde2d5d1522b24add20"
+  },
+  {
     "chapter": "SMPS Connecticut",
     "state": "Connecticut",
     "region": "Northeast",
@@ -543,7 +530,7 @@
     "location": "Zoom Meeting",
     "description": "When everything is urgent, how do you stop simply reacting and start making a greater impact? Battling Burnout tackles the beyond-busy reality of AEC marketing with practical strategies for prioritizing high-value work, managing expectations, setting boun",
     "is_virtual": true,
-    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=285&ts=1796302403"
+    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=285&ts=1797609193"
   },
   {
     "chapter": "SMPS Pittsburgh",
@@ -598,32 +585,6 @@
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=529&ts=1797012999"
   },
   {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "Get to Know SMPS Breakfast",
-    "date": "January 20, 2027",
-    "sort_date": "2027-01-20",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Membership",
-    "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=827&Itemid=115&year=2027&month=01&day=20&title=get-to-know-smps-breakfast&uid=c9e19d57e5f74e088f05d94d9b940769"
-  },
-  {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "HCC + SMPS The Design-Build Advantage",
-    "date": "January 20, 2027",
-    "sort_date": "2027-01-20",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Community Outreach",
-    "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=840&Itemid=115&year=2027&month=01&day=20&title=hcc--smps-the-design-build-advantage&uid=63fe8fc7bc77fbde2d5d1522b24add20"
-  },
-  {
     "chapter": "SMPS Kansas City",
     "state": "Missouri",
     "region": "Missouri Valley",
@@ -673,7 +634,7 @@
     "location": "DoubleTree By Hilton Deerfield, 100 Fairway Drive, Deerfield Beach, FL 33441, The Road Ahead: Straight Talk on South Florida\u2019s Transportation Future",
     "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1797540326"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1797684966"
   },
   {
     "chapter": "SMPS Tampa Bay",
@@ -686,7 +647,7 @@
     "location": "Benchmark International Arena, 401 Channelside Dr., Tampa, FL 33602",
     "description": "CREating Connections returns January 2027!",
     "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=574&ts=1796310976"
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=574&ts=1797624234"
   },
   {
     "chapter": "SMPS San Francisco",
@@ -710,9 +671,9 @@
     "sort_date": "2027-01-27",
     "time": "11:30 AM HST to 1:00 PM HST",
     "location": "Coffman Engineers, 745 Fort Street, Suite 400, Topa Financial Tower, Honolulu, HI 96813",
-    "description": "Elevate your market position, and identify opportunities to strengthen your brand identity and messaging.",
+    "description": "New Year! New You! Why it might be time for a brand audit.",
     "is_virtual": false,
-    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=285&ts=1797384225"
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=285&ts=1797648167"
   },
   {
     "chapter": "SMPS Chicago",
@@ -936,6 +897,19 @@
     "detail_url": "https://smpssd.starchapter.com/meetinginfo.php?id=148&ts=1796053349"
   },
   {
+    "chapter": "SMPS Colorado",
+    "state": "Colorado",
+    "region": "Southwest",
+    "title": "Save the Date: Healthcare Industry Panel",
+    "date": "February 03, 2027",
+    "sort_date": "2027-02-03",
+    "time": "TBD",
+    "location": "See event details",
+    "description": "Category: Programs",
+    "is_virtual": false,
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=839&Itemid=115&year=2027&month=02&day=03&title=save-the-date-healthcare-industry-panel&uid=4fd18f6eb0363f8f369993b9f5aff59c"
+  },
+  {
     "chapter": "SMPS Connecticut",
     "state": "Connecticut",
     "region": "Northeast",
@@ -973,19 +947,6 @@
     "description": "Join us for our March 2027 Study Group Cohort domain review and cram sessions!",
     "is_virtual": true,
     "detail_url": "https://smpsseattle.starchapter.com/meetinginfo.php?id=519&ts=1789193279"
-  },
-  {
-    "chapter": "SMPS Colorado",
-    "state": "Colorado",
-    "region": "Southwest",
-    "title": "Save the Date: Healthcare Industry Panel",
-    "date": "February 03, 2027",
-    "sort_date": "2027-02-03",
-    "time": "TBD",
-    "location": "See event details",
-    "description": "Category: Programs",
-    "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=839&Itemid=115&year=2027&month=02&day=03&title=save-the-date-healthcare-industry-panel&uid=4fd18f6eb0363f8f369993b9f5aff59c"
   },
   {
     "chapter": "SMPS Alaska",
@@ -1206,7 +1167,7 @@
     "location": "The Pacific Club, Card Room, 1451 Queen Emma Street, Honolulu, HI 96813",
     "description": "Earn how to network naturally, spark meaningful conversations, and build lasting professional relationships through genuine connections and intentional follow-up.",
     "is_virtual": false,
-    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=286&ts=1797556243"
+    "detail_url": "https://smpshawaii.starchapter.com/meetinginfo.php?id=286&ts=1797653218"
   },
   {
     "chapter": "SMPS Houston",
