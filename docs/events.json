@@ -1,18 +1,5 @@
 [
   {
-    "chapter": "SMPS Nebraska",
-    "state": "Nebraska",
-    "region": "Missouri Valley",
-    "title": "FREE VIRTUAL EVENT - AI Tips & Tricks: What\u2019s Working?",
-    "date": "December 28, 2026",
-    "sort_date": "2026-12-28",
-    "time": "11:30 AM to 1:00 PM",
-    "location": "Virtual Event",
-    "description": "Share your favorite AI tools, prompts, and time-saving tips!",
-    "is_virtual": true,
-    "detail_url": "https://smpsnebraska.starchapter.com/meetinginfo.php?id=321&ts=1795458498"
-  },
-  {
     "chapter": "SMPS Tampa Bay",
     "state": "Florida",
     "region": "Southeast",
@@ -23,7 +10,7 @@
     "location": "Annual Chapter Sponsorship",
     "description": "Become a SMPS Tampa Bay Annual Sponsor!",
     "is_virtual": false,
-    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=350&ts=1787073481"
+    "detail_url": "https://smpstampabay.starchapter.com/meetinginfo.php?id=350&ts=1798570640"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -319,10 +306,10 @@
     "date": "January 13, 2027",
     "sort_date": "2027-01-13",
     "time": "5:30 PM EST to 7:30 PM EST",
-    "location": "Drive Shack Richmond, 1647 Four Rings Drive, Richmond, VA 23233, Kick off 2027 with SMPS Virginia at Drive Shack for an evening of golf, networking, and giving back to our community., 1785 Kitimal Drive, Virginia Beach, VA 23454",
-    "description": "Follow Us Contact Us Get in Touch Sponsors Join Mailing List E-blasts include important announcements, upcoming events, and member/sponsor highlights. Get the latest news \u00a9 2026 SMPS Virginia All rights reserved. Terms of Use Privacy Policy Admin",
+    "location": "Drive Shack Richmond, 1647 Four Rings Drive, Richmond, VA 23233, Kick off 2027 with SMPS Virginia at Drive Shack for an evening of golf, networking, and giving back to our community.",
+    "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=262&ts=1797373734"
+    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=262&ts=1798487482"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -364,6 +351,19 @@
     "detail_url": "https://smpsmaryland.starchapter.com/meetinginfo.php?id=114&ts=1797369956"
   },
   {
+    "chapter": "SMPS Research Triangle",
+    "state": "North Carolina",
+    "region": "Southeast",
+    "title": "January Meet & Connect: The Bend Bar",
+    "date": "January 14, 2027",
+    "sort_date": "2027-01-14",
+    "time": "4:00 PM to 6:00 PM",
+    "location": "The Bend Bar, 853 West Morgan Street, Raleigh, NC 27603",
+    "description": "Join us for an SMPS RT Meet & Connect - free to attend but please register at the link below! Sponsors We Love Our Sponsors! Gain exposure to key potential business partners and decision makers through one of our dynamic sponsorship opportunities... Become a Sponsor \u00a9 2026 SMPS Research Triangle All rights reserved. Terms of Use Privacy Policy Admin \u00d7 Member Login Members Log In SMPS Research Triangle ID: Password: Forgot Username/Password?",
+    "is_virtual": false,
+    "detail_url": "https://smpstriangle.starchapter.com/meetinginfo.php?id=181&ts=1798551095"
+  },
+  {
     "chapter": "SMPS South Florida",
     "state": "Florida",
     "region": "Southeast",
@@ -400,7 +400,7 @@
     "location": "The Dena\u2019ina Center, 600 W. Seventh Avenue, Anchorage, AK 99501",
     "description": "Join us for an industry update on the Alaska LNG program",
     "is_virtual": false,
-    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1797313568"
+    "detail_url": "https://smpsalaska.starchapter.com/meetinginfo.php?id=161&ts=1798496717"
   },
   {
     "chapter": "SMPS Arizona",
@@ -427,6 +427,32 @@
     "description": "Learn about SMPS Membership Benefits!",
     "is_virtual": true,
     "detail_url": "https://smpsupstateny.starchapter.com/meetinginfo.php?id=271&ts=1796155518"
+  },
+  {
+    "chapter": "SMPS Columbus",
+    "state": "Ohio",
+    "region": "Heartland",
+    "title": "Market Engagement and Client Management: Where You Earn and Keep Your Best Clients!",
+    "date": "January 19, 2027",
+    "sort_date": "2027-01-19",
+    "time": "9:00 AM to 11:00 AM",
+    "location": "Nationwide & Ohio Farm Bureau 4-H Center, 2201 Fred Taylor Dr., Columbus, OH 43210",
+    "description": "",
+    "is_virtual": false,
+    "detail_url": "https://smpscolumbus.starchapter.com/meetinginfo.php?id=182&ts=1798513180"
+  },
+  {
+    "chapter": "SMPS Los Angeles",
+    "state": "California",
+    "region": "Pacific",
+    "title": "SMPS/LA Annual Meeting & Happy Hour",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "5:30 PM PST to 8:00 PM PST",
+    "location": "Fogo de Ch\u00e3o, 800 S Figueroa St., Los Angeles, CA 90017",
+    "description": "Join us for the SMPS/LA Annual Meeting & Happy Hour as we celebrate the accomplishments of 2026, recognize our chapter leaders and volunteers, and look ahead to an exciting year together.",
+    "is_virtual": false,
+    "detail_url": "https://smpsla.starchapter.com/meetinginfo.php?id=183&ts=1798493104"
   },
   {
     "chapter": "SMPS Sacramento",
@@ -559,6 +585,19 @@
     "detail_url": "https://smpshouston.starchapter.com/meetinginfo.php?id=219&ts=1796691377"
   },
   {
+    "chapter": "SMPS Utah",
+    "state": "Utah",
+    "region": "Southwest",
+    "title": "January Program: Utah Elevated in Action",
+    "date": "January 20, 2027",
+    "sort_date": "2027-01-20",
+    "time": "11:30 AM to 1:00 PM",
+    "location": "The Grand America, 555 S. Main Street",
+    "description": "Salt Lake City, UT From plans to projects: Learn how the Utah Elevated plan could shape investment, infrastructure, and future opportunities for Utah\u2019s AEC industry. Join Lance Soffe of the Governor\u2019s Office of Economic Development and Scott Wolford of the Northern Utah Eco",
+    "is_virtual": false,
+    "detail_url": "https://smpsutah.starchapter.com/meetinginfo.php?id=479&ts=1798504757"
+  },
+  {
     "chapter": "SMPS Seattle",
     "state": "Washington",
     "region": "Pacific",
@@ -611,6 +650,32 @@
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=325&ts=1770238586"
   },
   {
+    "chapter": "SMPS Northeast Ohio",
+    "state": "Ohio",
+    "region": "Heartland",
+    "title": "New Member Breakfast",
+    "date": "January 22, 2027",
+    "sort_date": "2027-01-22",
+    "time": "9:00 AM to 11:00 AM",
+    "location": "Creekside Restaurant and Bar, 8803 Brecksville Rd, Brecksville, OH 44141",
+    "description": "Join us in the private dining room at Creekside Restaurant & Bar for breakfast and to learn what SMPS can do for you!",
+    "is_virtual": false,
+    "detail_url": "https://smpsneo.starchapter.com/meetinginfo.php?id=219&ts=1798638748"
+  },
+  {
+    "chapter": "SMPS Virginia",
+    "state": "Virginia",
+    "region": "Southeast",
+    "title": "What's Next? A State of the AEC Industry as We Head into 2027",
+    "date": "January 22, 2027",
+    "sort_date": "2027-01-22",
+    "time": "1:00 PM EST to 2:00 PM EST",
+    "location": "Virtual, 1785 Kitimal Drive, Virginia Beach, VA 23454",
+    "description": "Get a forward-looking perspective on what 2027 holds for the AEC industry, exploring key market forecasts, industry research, emerging trends, and challenges shaping the future of AEC firms. Follow Us Contact Us Get in Touch Sponsors Join Mailing List E-blasts include important announcements, upcoming events, and member/sponsor highlights. Get the latest news \u00a9 2026 SMPS Virginia All rights reserved. Terms of Use Privacy Policy Admin",
+    "is_virtual": true,
+    "detail_url": "https://smpsva.starchapter.com/meetinginfo.php?id=260&ts=1795203666"
+  },
+  {
     "chapter": "SMPS Orange County",
     "state": "California",
     "region": "Pacific",
@@ -634,7 +699,7 @@
     "location": "DoubleTree By Hilton Deerfield, 100 Fairway Drive, Deerfield Beach, FL 33441, The Road Ahead: Straight Talk on South Florida\u2019s Transportation Future",
     "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1797684966"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1798575198"
   },
   {
     "chapter": "SMPS Tampa Bay",
@@ -657,10 +722,10 @@
     "date": "January 27, 2027",
     "sort_date": "2027-01-27",
     "time": "8:00 AM - 5:30 PM",
-    "location": "TBD",
-    "description": "Stay tuned for more information.",
+    "location": "Oakstop - California Ballroom, 1736 Franklin Street, https://oakstop.com/",
+    "description": "Oakland,  94612 Stay tuned for more information.",
     "is_virtual": false,
-    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1797373239"
+    "detail_url": "https://smpssf.starchapter.com/meetinginfo.php?id=639&ts=1798606220"
   },
   {
     "chapter": "SMPS Hawaii",
@@ -736,9 +801,9 @@
     "sort_date": "2027-01-27",
     "time": "5:30 PM EST to 8:30 PM EST",
     "location": "City Winery, 990 Filbert Street, Philadelphia, PA 19107",
-    "description": "Join us for an evening honoring the outstanding members, exceptional firms, and award-winning projects that make our organization special, as we celebrate our accomplishments and kick off our 45th year together! Refund Policy Refunds for cancellations made two business days (48 hours) in advance of an event will be provided and are subject to a $5.00 processing fee. Contact Treasurer via email with requests.",
+    "description": "Join us for an evening honoring the outstanding members, exceptional firms, and award-winning projects that make our organization special, as we celebrate our accomplishments and kick off our 45th year together!",
     "is_virtual": false,
-    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=286&ts=1795641777"
+    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=286&ts=1798493591"
   },
   {
     "chapter": "SMPS Austin",
@@ -812,11 +877,11 @@
     "title": "Prove It: Making the Case for Proposal Resources",
     "date": "January 28, 2027",
     "sort_date": "2027-01-28",
-    "time": "9:00 AM to 11:00 PM",
+    "time": "9:00 AM to 11:00 AM",
     "location": "TKDA, 3311 E Old Shakopee Road, Suite 300, Bloomington, MN 55425, https://www.tkda.com/",
     "description": "What does your proposal effort really cost, and how can you make sure your firm sees its value? Join us for a hands-on workshop featuring real-world examples, practical exercises, and peer insights to uncover the true investment behind every pursuit. Walk",
     "is_virtual": false,
-    "detail_url": "https://smpstc.starchapter.com/meetinginfo.php?id=273&ts=1796670528"
+    "detail_url": "https://smpstc.starchapter.com/meetinginfo.php?id=273&ts=1798567314"
   },
   {
     "chapter": "SMPS Charlotte",
@@ -900,14 +965,14 @@
     "chapter": "SMPS Colorado",
     "state": "Colorado",
     "region": "Southwest",
-    "title": "Save the Date: Healthcare Industry Panel",
+    "title": "Building with Heart: Key Trends in Colorado's Healthcare Market",
     "date": "February 03, 2027",
     "sort_date": "2027-02-03",
     "time": "TBD",
     "location": "See event details",
     "description": "Category: Programs",
     "is_virtual": false,
-    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=839&Itemid=115&year=2027&month=02&day=03&title=save-the-date-healthcare-industry-panel&uid=4fd18f6eb0363f8f369993b9f5aff59c"
+    "detail_url": "https://smpsc.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=839&Itemid=115&year=2027&month=02&day=03&title=building-with-heart-key-trends-in-colorados-healthcare-market&uid=4fd18f6eb0363f8f369993b9f5aff59c"
   },
   {
     "chapter": "SMPS Connecticut",
@@ -986,6 +1051,19 @@
     "description": "Our nationally recognized bootcamp program will get you ready to tackle the CPSM test in no time - helping you join a distinguished group of professionals committed to professional excellence, career advancement, and an ongoing pursuit of knowledge.",
     "is_virtual": false,
     "detail_url": "https://smpsdc.starchapter.com/meetinginfo.php?id=176&ts=1796936878"
+  },
+  {
+    "chapter": "SMPS Philadelphia",
+    "state": "Pennsylvania",
+    "region": "Northeast",
+    "title": "MEMBERS ONLY Tech Tuesday - What the Heck is a KPI? Demystifying Social Media Metrics",
+    "date": "February 09, 2027",
+    "sort_date": "2027-02-09",
+    "time": "12:00 PM EST to 12:30 PM EST",
+    "location": "Zoom Meeting",
+    "description": "Your post got likes. Now what? What do your social media numbers tell you about what\u2019s working...and what's not? This session will help you make sense of metrics like reach, impressions, and engagement so you can refine your social media strategy and meas",
+    "is_virtual": true,
+    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=289&ts=1798487510"
   },
   {
     "chapter": "SMPS San Antonio",
@@ -1129,6 +1207,19 @@
     "description": "Miami, FL Connecting the AEC Industry to the Engineering Excellence, Innovative Design, and Construction Expertise Behind Miami\u2019s Next Icon.",
     "is_virtual": false,
     "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=243&ts=1796829828"
+  },
+  {
+    "chapter": "SMPS Philadelphia",
+    "state": "Pennsylvania",
+    "region": "Northeast",
+    "title": "Market Research Simplified: A Hands-On Workshop for AEC Firms",
+    "date": "February 17, 2027",
+    "sort_date": "2027-02-17",
+    "time": "12:00 PM EST to 2:30 PM EST",
+    "location": "Pennoni, 1900 Market Street, Suite 300, Philadelphia, PA 19103, What if better market research could change the way your firm pursues work? From smarter go/no-go decisions to identifying new market opportunities, effective research is the foundation of a stronger business development strategy. In this interactive work",
+    "description": "Refund Policy Refunds for cancellations made two business days (48 hours) in advance of an event will be provided and are subject to a $5.00 processing fee. Contact Treasurer via email with requests.",
+    "is_virtual": false,
+    "detail_url": "https://smpsphiladelphia.starchapter.com/meetinginfo.php?id=288&ts=1798487631"
   },
   {
     "chapter": "SMPS Pittsburgh",
@@ -1297,7 +1388,7 @@
     "location": "TBD",
     "description": "Do you want to increase your BD and marketing team\u2019s capacity and efficiency? Look no further than utilizing your Customer Relationship Management (CRM) system",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=329&ts=1796686451"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=329&ts=1798572459"
   },
   {
     "chapter": "SMPS South Florida",
@@ -1352,6 +1443,19 @@
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=367&ts=1793637230"
   },
   {
+    "chapter": "SMPS Southeast Louisiana",
+    "state": "Louisiana",
+    "region": "Southern",
+    "title": "Making Big Moves Marketing Workshop",
+    "date": "April 14, 2027",
+    "sort_date": "2027-04-14",
+    "time": "9:00 AM CDT to 5:00 PM CDT",
+    "location": "Metairie Country Club, 580 Woodvine Avenue, Metairie, LA 580 Woodvine Ave, http://www.metairiecc.org",
+    "description": "Beyond the Blueprint",
+    "is_virtual": false,
+    "detail_url": "https://smpssela.starchapter.com/meetinginfo.php?id=519&ts=1796921218"
+  },
+  {
     "chapter": "SMPS South Florida",
     "state": "Florida",
     "region": "Southeast",
@@ -1385,8 +1489,8 @@
     "date": "April 27, 2027",
     "sort_date": "2027-04-27",
     "time": "4:00 PM to 7:00 PM",
-    "location": "The Avenue, 631 NE Grand Ave, Portland, OR 97232, https://djcoregon.com/event/phenoms-and-icons/",
-    "description": "Bringing together A/E/C professionals from across the region for an evening centered on meaningful conversations, industry insight, and connection. Calendar of Events Industry Events DJC Phenoms & Icons Celebration December 9, 2026 | The Sentinel + 5 PM to 8 PM Learn More: Registration Help If you are a new or reinstated member, please email info@smpsoregon.org for assistance completing your registration. The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb",
+    "location": "The Avenue, 631 NE Grand Ave, Portland, OR 97232, https://smps.org/marketing-communications-awards/, https://djcoregon.com/event/top-projects/",
+    "description": "Bringing together A/E/C professionals from across the region for an evening centered on meaningful conversations, industry insight, and connection. Calendar of Events Industry Events SMPS Marketing Communications Awards Early entries due 2/18/2027 Learn More: DJC Top Projects Awards Early due 3/5/2027 Learn More: Registration Help If you are a new or reinstated member, please email info@smpsoregon.org for assistance completing your registration. The Society for Marketing Professional Services is the only marketing organization dedicated to creating business opportunities  in the A/E/C industry. Learn more  \u00bb",
     "is_virtual": false,
     "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=225&ts=1796420823"
   },
@@ -1401,7 +1505,7 @@
     "location": "TBD",
     "description": "Join seasoned marketers Melanie Meeks and Allie Horne on a rock-and-roll themed journey to improve your proposal writing skills.",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=331&ts=1797526793"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=331&ts=1798572430"
   },
   {
     "chapter": "SMPS Austin",
@@ -1453,7 +1557,7 @@
     "location": "TBD",
     "description": "Most of us get promoted because we're great at our jobs, and then we meet the monsters no one warned us about: the \"quick favor\" that doubles our workload, the RFP that lands with three days' notice and the stakeholder who goes silent until the night befo",
     "is_virtual": false,
-    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=332&ts=1797527158"
+    "detail_url": "https://smpsntx.starchapter.com/meetinginfo.php?id=332&ts=1798572177"
   },
   {
     "chapter": "SMPS Arizona",
