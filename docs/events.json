@@ -644,7 +644,7 @@
     "date": "January 21, 2027",
     "sort_date": "2027-01-21",
     "time": "11:45 AM to 1:00 PM",
-    "location": "TBD",
+    "location": "EEA Consulting Engineers, 7300 Ranch Road 2222 Building II, #100, Austin, TX 78730",
     "description": "Learn how stronger brand visibility can help your AEC firm **stand out, build trust, and stay top of mind** before the next RFP is released.",
     "is_virtual": false,
     "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=325&ts=1770238586"
@@ -660,7 +660,7 @@
     "location": "Creekside Restaurant and Bar, 8803 Brecksville Rd, Brecksville, OH 44141",
     "description": "Join us in the private dining room at Creekside Restaurant & Bar for breakfast and to learn what SMPS can do for you!",
     "is_virtual": false,
-    "detail_url": "https://smpsneo.starchapter.com/meetinginfo.php?id=219&ts=1798638748"
+    "detail_url": "https://smpsneo.starchapter.com/meetinginfo.php?id=219&ts=1798639307"
   },
   {
     "chapter": "SMPS Virginia",
@@ -699,7 +699,7 @@
     "location": "DoubleTree By Hilton Deerfield, 100 Fairway Drive, Deerfield Beach, FL 33441, The Road Ahead: Straight Talk on South Florida\u2019s Transportation Future",
     "description": "",
     "is_virtual": false,
-    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1798575198"
+    "detail_url": "https://smpssouthflorida.starchapter.com/meetinginfo.php?id=245&ts=1798639840"
   },
   {
     "chapter": "SMPS Tampa Bay",
@@ -764,7 +764,7 @@
     "location": "Virtual",
     "description": "Join us for SMPS Coffee & Conversations! Whether you're a new member looking to get the most out of your membership or a longtime member interested in becoming more involved, this is a great opportunity to connect, learn, and ask questions. We'll highligh",
     "is_virtual": true,
-    "detail_url": "https://smpsny.starchapter.com/meetinginfo.php?id=183&ts=1797372912"
+    "detail_url": "https://smpsny.starchapter.com/meetinginfo.php?id=183&ts=1798662042"
   },
   {
     "chapter": "SMPS Greater Cincinnati",
@@ -816,7 +816,7 @@
     "location": "The Brewtorium Brewery & Kitchen, 6015 Dillard Cir A, Austin, TX  78752",
     "description": "Register Now!",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=371&ts=1796662159"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=371&ts=1798651897"
   },
   {
     "chapter": "SMPS Houston",
@@ -908,6 +908,19 @@
     "description": "Join us at GROW, SMPS Oregon's annual kickoff event, to connect with fellow members, meet our new chapter leadership and discover opportunities to get involved and make the most of your membership in the year ahead.",
     "is_virtual": false,
     "detail_url": "https://smpsoregon.starchapter.com/meetinginfo.php?id=226&ts=1797277286"
+  },
+  {
+    "chapter": "SMPS Palmetto",
+    "state": "South Carolina",
+    "region": "Southeast",
+    "title": "Never Have I Ever... Survived AEC Marketing",
+    "date": "January 28, 2027",
+    "sort_date": "2027-01-28",
+    "time": "11:30 AM EST to 1:00 PM EST",
+    "location": "Two Liberty Square, 75 Beattie Place, Greenville, SC 29601",
+    "description": "Join SMPS Palmetto Past Presidents Jehan Wills and Caroline Schwengel for an interactive game of \"Never Have I Ever\u2026\" that turns AEC marketing mishaps and deadline chaos into practical strategies for managing competing priorities, streamlining workflows,",
+    "is_virtual": false,
+    "detail_url": "https://smpspalmetto.starchapter.com/meetinginfo.php?id=403&ts=1798672211"
   },
   {
     "chapter": "SMPS Central Florida",
@@ -1193,7 +1206,7 @@
     "location": "Postino Bryker Woods, 1615 W 35th St., Austin , TX 78703",
     "description": "Invite Only - More Information to Come",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=366&ts=1793636990"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=366&ts=1798650183"
   },
   {
     "chapter": "SMPS South Florida",
@@ -1440,7 +1453,7 @@
     "location": "Renaissance Hotel Arboretum, 9721 Arboretum Blvd., Austin , TX 78759",
     "description": "Stay Tuned!",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=367&ts=1793637230"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=367&ts=1798650315"
   },
   {
     "chapter": "SMPS Southeast Louisiana",
@@ -1518,7 +1531,7 @@
     "location": "The Junior League of Austin, 5330 Bluffstone Cv, Austin , TX 78759",
     "description": "Save The Date",
     "is_virtual": false,
-    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=368&ts=1793637420"
+    "detail_url": "https://smpsaustin.starchapter.com/meetinginfo.php?id=368&ts=1798650368"
   },
   {
     "chapter": "SMPS Pittsburgh",

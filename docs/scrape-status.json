@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T09:02:54",
-  "total_events": 124,
+  "last_updated": "2026-12-31T08:21:36",
+  "total_events": 125,
   "batch": {
     "batch_index": 0,
     "batch_count": 1,
@@ -640,9 +640,9 @@
       "url": "https://smpspalmetto.starchapter.com/meetinginfo.php?cat=ALL",
       "status": "success",
       "message": "Scraped successfully.",
-      "events_found": 1,
+      "events_found": 2,
       "load_attempts": 1,
-      "lines_loaded": 48,
+      "lines_loaded": 57,
       "rejected_dates": 0,
       "skipped_past_events": 0
     },
@@ -668,7 +668,7 @@
       "message": "Scraped successfully.",
       "events_found": 7,
       "load_attempts": 1,
-      "lines_loaded": 107,
+      "lines_loaded": 109,
       "rejected_dates": 0,
       "skipped_past_events": 0
     },
